@@ -1,4 +1,4 @@
-I hope there will be a video some day to show the transcription process (I've drafted one at [https://github.com/kent-rasmussen/azt/releases/download/v0.8.5/Transcription.mp4](Transcription demo video)), but here are a couple images of the window with a new set of buttons I made today. This is what the buttons (white bounded, in the lower right) look like when the page loads:
+I hope there will be a video some day to show the transcription process (I've drafted one [here](https://github.com/kent-rasmussen/azt/releases/download/v0.8.5/Transcription.mp4)), but here are a couple images of the window with a new set of buttons I made today. This is what the buttons (white bounded, in the lower right) look like when the page loads:
 
 ![window on load](https://user-images.githubusercontent.com/60263886/133132098-faa80a90-31f1-4930-9a3c-11685e22aa39.png)
 
