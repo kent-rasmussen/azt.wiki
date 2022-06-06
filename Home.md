@@ -1,2 +1,3 @@
-Here are some brief photo tutorials:
-* [Transcription page with comparison of tone groups](https://github.com/kent-rasmussen/azt/wiki/Transcription-page-with-comparison-of-tone-groups)
+* [Here](https://github.com/kent-rasmussen/azt/wiki/Video-Drafts) are some brief photo tutorials.
+* [Here](https://github.com/kent-rasmussen/azt/wiki/Screenshots) are some screenshots of A→Z+T.
+* More screenshots, of [Transcription task with comparison of tone groups](https://github.com/kent-rasmussen/azt/wiki/Transcription-page-with-comparison-of-tone-groups)
