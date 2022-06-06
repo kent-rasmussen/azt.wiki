@@ -40,7 +40,7 @@ The second line is the language being analyzed. If it isn't named (if it says "L
 
 ![langname](https://github.com/kent-rasmussen/azt/releases/download/v0.9.1/Q_langname.png)
 
-If the language has already been named, clicking on it then lets you choose between multiple languages in your database to study:
+If the language has already been named, and if there are multiple (non-gloss) languages in your database, clicking on it lets you choose between them:
 
 ![UIlang](https://github.com/kent-rasmussen/azt/releases/download/v0.9.1/Q_analang.png)
 
