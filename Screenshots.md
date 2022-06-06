@@ -105,7 +105,7 @@ To fill in what you want before the lexical form, click to the left of <xyz word
 
 To fill in what you want after the lexical form, click to the right of <xyz word> to get this dialog:
 
-![DFlangAfter](https://github.com/kent-rasmussen/azt/releases/download/v0.9.1/DF_langAfter.png)
+![DFglAfter](https://github.com/kent-rasmussen/azt/releases/download/v0.9.1/DF_glAfter.png)
 
 Describe filling this in, and getting examples, then finish with the following:
 
