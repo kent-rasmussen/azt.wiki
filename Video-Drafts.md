@@ -1,5 +1,5 @@
 - Here is a video that shows [how I transcribe the tone groups sorted in frames](https://github.com/kent-rasmussen/azt/releases/download/v0.8.5/Transcription.mp4).
 - Here's one that deals with [using praat to verify sound recordings](https://github.com/kent-rasmussen/azt/releases/download/v0.8.6/PraatVerification.mp4).
 - Here is a video that shows [how I join draft UF tone groups](https://github.com/kent-rasmussen/azt/releases/download/v0.8.6.1/JoiningUFgroups.mp4)
--There are two videos to show what constitutes a good, distinct set of tone frames, [here for Nouns](https://github.com/kent-rasmussen/azt/releases/download/v0.8.6.1/NounToneFrames.bvm.mp4) and another [here for verbs](https://github.com/kent-rasmussen/azt/releases/download/v0.8.6.1/VerbToneFrames.bvm.mp4)
--Here is a short video showing how to [edit files](https://github.com/kent-rasmussen/azt/releases/download/v0.9.1/CleanupSoundFiles.mp4) that were recorded fine, but with space or noise before or after the utterance.
+- There are two videos to show what constitutes a good, distinct set of tone frames, [here for Nouns](https://github.com/kent-rasmussen/azt/releases/download/v0.8.6.1/NounToneFrames.bvm.mp4) and another [here for verbs](https://github.com/kent-rasmussen/azt/releases/download/v0.8.6.1/VerbToneFrames.bvm.mp4)
+- Here is a short video showing how to [edit files](https://github.com/kent-rasmussen/azt/releases/download/v0.9.1/CleanupSoundFiles.mp4) that were recorded fine, but with space or noise before or after the utterance.
