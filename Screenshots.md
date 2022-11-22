@@ -127,13 +127,13 @@ If you select "Start work on a new language" you will see this:
 
 Enter your ISO 639-3 code, and the rest of the setup is mostly automatic.
 
-If you select "Copy work from a USB drive", you will see this:
+If you select "Copy work from a USB drive", you will see a dialog to select a folder:
 
 ![New_USB.png](https://github.com/kent-rasmussen/azt/releases/download/v0.9.8/New_USB.png)
 
 Select the USB drive where your repository is, then select the folder that contains the repository (as in this image).
 
-And if you select "Select another database on my computer", you will see this:
+And if you select "Select another database on my computer", you will see a dialog to select a file:
 
 ![New_HD](https://github.com/kent-rasmussen/azt/releases/download/v0.9.8/New_HD.png)
 
