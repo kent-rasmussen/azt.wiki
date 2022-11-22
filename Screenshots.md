@@ -112,3 +112,31 @@ Describe filling this in, and getting examples, then finish with the following:
 Once you have filled in all the data, you can see what that looks like on data from your database, including where you have put spaces (or not) to separate words. Each time you click "Get Example" you get another example, so you can thoroughly test this frame on lots of lexical items before moving on:
 
 ![DFname](https://github.com/kent-rasmussen/azt/releases/download/v0.9.1/DF_exwData.png)
+
+# Changing Databases
+
+On opening A→Z+T for the first time, or when you select "Advanced/Change to another database" in the menu, you will see this dialog:
+
+![New_1](https://github.com/kent-rasmussen/azt/releases/download/v0.9.8/New_1.png)
+
+If you have opened databases on this computer in A→Z+T before, you will see them listed also, so you can switch between two or more databases if needed. 
+
+If you select "Start work on a new language" you will see this:
+
+![New_New](https://github.com/kent-rasmussen/azt/releases/download/v0.9.8/New_New.png)
+
+Enter your ISO 639-3 code, and the rest of the setup is mostly automatic.
+
+If you select "Copy work from a USB drive", you will see this:
+
+![New_USB.png](https://github.com/kent-rasmussen/azt/releases/download/v0.9.8/New_USB.png)
+
+Select the USB drive where your repository is, then select the folder that contains the repository (as in this image).
+
+And if you select "Select another database on my computer", you will see this:
+
+![New_HD](https://github.com/kent-rasmussen/azt/releases/download/v0.9.8/New_HD.png)
+
+You may need to enter the directory and select on the LIFT file, like this:
+
+![New_HDfile](https://github.com/kent-rasmussen/azt/releases/download/v0.9.8/New_HDfile.png)
