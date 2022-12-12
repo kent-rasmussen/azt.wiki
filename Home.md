@@ -1,5 +1,16 @@
-* [Here](wiki/pdf/Design Criteria.pdf) is a one page PDF description of my design criteria.
-* [Here](pdf/Design-Criteria.pdf) is a one page PDF description of my design criteria.
+# Philosophical
+* [Here](../pdf/Design%20Criteria.pdf) is a one page PDF description of my design criteria for [A→Z+T].
+* [Here](../pdf/Emic%20First%20Phonology_paper.pdf) is a four page PDF justification of two positions underpinning the work [A→Z+T] is designed to support:
+- starting with data collected in the language of wider communication (LWC).
+- collecting categorical judgments before assigning value to any item or group.
+
+# Practical
 * [Here](https://github.com/kent-rasmussen/azt/wiki/Video-Drafts) are some brief photo tutorials.
 * [Here](Screenshots) are some screenshots of A→Z+T.
 * More screenshots, of [Transcription task with comparison of tone groups](https://github.com/kent-rasmussen/azt/wiki/Transcription-page-with-comparison-of-tone-groups)
+
+[A→Z+T]:  https://github.com/kent-rasmussen/azt
+[WeSay]:  https://software.sil.org/wesay/
+[FLEx]: https://software.sil.org/fieldworks/
+[LIFT]: https://code.google.com/archive/p/lift-standard/
+[CAWL]: http://www.comparalex.org/resources/SIL%20Comparative%20African%20Word%20List.pdf
