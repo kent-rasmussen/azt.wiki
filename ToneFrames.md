@@ -28,3 +28,9 @@ The user will have the option to skip a word that doesn't work in a frame. This 
 Once you have the form and gloss content in the appropriate boxes, click on 'see it on a word from the dictionary', and you will get the frame as you have defined it applied to some word (in the filter you have currently set). You can try this on a number of words; **continue to click that button**, to see how it will look on different entries. There is no easy way to change this frame after you define it (other than deleting them all and starting from scratch), so I encourage you to take your time before moving on. When you are happy with the frame, click on "use this tone frame".
 
 If you absolutely regret a tone frame you have set up, all your frames are stored in `<lift filename>_ToneFrames.py` next to your [LIFT] file. Be careful editing this, though; you may need to redefine all your frames if you corrupt this file (This would be a great time to **ask for help** if you don't absolutely certainly know what you're doing).
+
+[A→Z+T]:  https://github.com/kent-rasmussen/azt
+[WeSay]:  https://software.sil.org/wesay/
+[FLEx]: https://software.sil.org/fieldworks/
+[LIFT]: https://code.google.com/archive/p/lift-standard/
+[CAWL]: http://www.comparalex.org/resources/SIL%20Comparative%20African%20Word%20List.pdf
