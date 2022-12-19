@@ -1,7 +1,7 @@
 # Tone Frames in [A→Z+T]
 
 ## Tone Frame Design
-In order to sort tone data in [A→Z+T], you have to have tone frames defined. There is a tool in [A→Z+T] to help you **define** your tone frames, but help **designing** your tone frames is beyond the scope of [A→Z+T]. How to design good tone frames is covered in a field methods course in some graduate linguistics programs, and you have find further help in Keith Snider's Tone Analysis for Field Linguists (2018). I have also made two short videos that show good frames [here](../../releases/download/v0.8.6.1/NounToneFrames.bvm.mp4) and [here](../../releases/download/v0.8.6.1/VerbToneFrames.bvm.mp4). If this is not enough for you, you should get help from a linguist that can do this with you. It involves syntactic analysis for each of the grammatical categories that you will study.
+In order to sort tone data in [A→Z+T], you have to have tone frames defined. There is a tool in [A→Z+T] to help you **define** your tone frames, but help **designing** your tone frames is beyond the scope of [A→Z+T]. How to design good tone frames is covered in a field methods course in some graduate linguistics programs, and you have find further help in Keith Snider's Tone Analysis for Field Linguists (2018). I have also made [these videos](Designing-Tone-Frames) that show good frames. If this is not enough for you, you should get help from a linguist that can do this with you. It involves syntactic analysis for each of the grammatical categories that you will study.
 
 If you must work in the absence of someone to help you design your tone frames, you can always define a frame and use it, and see what you get. If you do this, please understand that you may be doing more work than you need to —though this may be preferable to having to wait for a trained linguist to get started (see my further recommendations [here](HELP_PREREQUISITES.md#field-work-develop-draft-tone-frames)).
 
@@ -28,6 +28,28 @@ The user will have the option to skip a word that doesn't work in a frame. This 
 Once you have the form and gloss content in the appropriate boxes, click on 'see it on a word from the dictionary', and you will get the frame as you have defined it applied to some word (in the filter you have currently set). You can try this on a number of words; **continue to click that button**, to see how it will look on different entries. There is no easy way to change this frame after you define it (other than deleting them all and starting from scratch), so I encourage you to take your time before moving on. When you are happy with the frame, click on "use this tone frame".
 
 If you absolutely regret a tone frame you have set up, all your frames are stored in `<lift filename>_ToneFrames.py` next to your [LIFT] file. Be careful editing this, though; you may need to redefine all your frames if you corrupt this file (This would be a great time to **ask for help** if you don't absolutely certainly know what you're doing).
+
+## Recommended Field Work Process: Develop draft tone frames
+- See [Tone Frame Design](#tone-frame-design) above for a description of this task.
+- Work with one speaker, as this can be a lot of work, and doesn't typically require group discussion.
+- You want at least four frames, such that
+  - Each frame gives a different tonal melody than the other frames:
+    - High tone immediately before the word
+    - High tone immediately after the word
+    - Low tone immediately before the word
+    - Low tone immediately after the word
+  - Each frame can be used with almost all words in the class for which they were designed (i.e., noun or verb).
+- This may take several hours, or longer.
+- If you don't already understand what this entails, you will need help from a linguist near you.
+- If you think you _do_ already understand what this entails, please watch [these videos](Designing-Tone-Frames), just so we're on the same page.
+
+## Define Your Tone Frames in [A→Z+T]
+- Instructions are [here](#tone-frame-definition).
+- Do more extensive testing of your tone frames, again with one speaker.
+  - You can test a frame with more words, more quickly, by doing some sorting in [A→Z+T].
+  - confirm that word-frame combinations look OK, and
+  - confirm that most words work in each of the frames. If a frame has many words that don't work in it, you should probably replace it.
+  - ATTENTION: to **confirm your tone frames** will give you what you need for tone analysis, do one syllable profile of about 25 words in each of your proposed frames, for each of nouns and verbs. Record all that data, then send this data to me (see [Collaborate and Get Help](#collaborate-and-get-help), below) **_before_ doing a lot more sorting**.
 
 [A→Z+T]:  https://github.com/kent-rasmussen/azt
 [WeSay]:  https://software.sil.org/wesay/

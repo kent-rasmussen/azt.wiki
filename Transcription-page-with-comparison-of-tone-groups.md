@@ -1,4 +1,4 @@
-I hope there will be a video some day to show the transcription process (I've drafted one [here](https://github.com/kent-rasmussen/azt/releases/download/v0.8.5/Transcription.mp4)), but here are a couple images of the window with a new set of buttons I made today. This is what the buttons (white bounded, in the lower right) look like when the page loads:
+I hope there will be a video some day to show the transcription process (I've drafted one [here](videos/Transcription.mp4)), but here are a couple images of the window with a new set of buttons I made today. This is what the buttons (white bounded, in the lower right) look like when the page loads:
 
 ![window on load](https://user-images.githubusercontent.com/60263886/133132098-faa80a90-31f1-4930-9a3c-11685e22aa39.png)
 
@@ -9,9 +9,7 @@ Anyway, selecting a comparative group makes another button in that white bounded
 ![window after group selection](https://user-images.githubusercontent.com/60263886/133132242-fd4c870c-9d1d-4fa8-bf0d-9d2561d7c052.png)
 
 This frame is white bounded to set it off from the other block of playable buttons, as they are otherwise the same. Both allow you to play recordings you have made of each word, and both have the cycle/refresh button so you can go through the words in that group, rather than depending on one word to be your best example of the group.
- 
+
 Armed with this comparison, the linguist can how more confidently mark the two groups as transcribed the same, as before, or else notice a difference that should contribute to a difference in their transcriptions.
 
 In case it isn't obvious, this is not a two way street. The group you're editing (with buttons on the left) are the ones being named by the field. If you decide that you want to change the *other* group, you need to finish with this one (however you like), then change the next one when you are editing it (by cycling through them, or by exiting and selecting that group, and opening this window again).
-
- 
