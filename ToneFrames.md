@@ -3,7 +3,7 @@
 ## Tone Frame Design
 In order to sort tone data in [A→Z+T], you have to have tone frames defined. There is a tool in [A→Z+T] to help you **define** your tone frames, but help **designing** your tone frames is beyond the scope of [A→Z+T]. How to design good tone frames is covered in a field methods course in some graduate linguistics programs, and you have find further help in Keith Snider's Tone Analysis for Field Linguists (2018). I have also made [these videos](Designing-Tone-Frames) that show good frames. If this is not enough for you, you should get help from a linguist that can do this with you. It involves syntactic analysis for each of the grammatical categories that you will study.
 
-If you must work in the absence of someone to help you design your tone frames, you can always define a frame and use it, and see what you get. If you do this, please understand that you may be doing more work than you need to —though this may be preferable to having to wait for a trained linguist to get started (see my further recommendations [below](#recommended-field-work-process-develop-draft-tone-frames)).
+If you must work in the absence of someone to help you design your tone frames, you can always define a frame and use it, and see what you get. If you do this, please understand that you may be doing more work than you need to —though this may be preferable to having to wait for a trained linguist to get started (see my further recommendations [below](#recommended-field-work-process)).
 
 Once you **design** frames you want to use, see [the next section](#tone-frame-definition) for technical notes on how to **define** the frame in [A→Z+T].
 
@@ -29,7 +29,9 @@ Once you have the form and gloss content in the appropriate boxes, click on 'see
 
 If you absolutely regret a tone frame you have set up, all your frames are stored in `<lift filename>_ToneFrames.py` next to your [LIFT] file. Be careful editing this, though; you may need to redefine all your frames if you corrupt this file (This would be a great time to **ask for help** if you don't absolutely certainly know what you're doing).
 
-## Recommended Field Work Process: Develop draft tone frames
+## Recommended Field Work Process:
+
+### Develop draft tone frames
 - See [Tone Frame Design](#tone-frame-design) above for a description of this task.
 - Work with one speaker, as this can be a lot of work, and doesn't typically require group discussion.
 - You want at least four frames, such that
@@ -43,7 +45,7 @@ If you absolutely regret a tone frame you have set up, all your frames are store
 - If you don't already understand what this entails, you will need help from a linguist near you.
 - If you think you _do_ already understand what this entails, please watch [these videos](Designing-Tone-Frames), just so we're on the same page.
 
-## Test Your Tone Frames in [A→Z+T]
+### Test Your Tone Frames in [A→Z+T]
 - Instructions to [define tone frames](#tone-frame-definition) are above.
 - Do more extensive testing of your tone frames, again with one speaker.
   - You can test a frame with more words, more quickly, by doing some sorting in [A→Z+T].
