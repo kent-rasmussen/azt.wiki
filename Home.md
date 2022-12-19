@@ -6,9 +6,9 @@
 
 # Practical
 * Information on [Tone Frames](ToneFrames) in [A→Z+T].
-* [Here](https://github.com/kent-rasmussen/azt/wiki/Video-Drafts) are some brief photo tutorials.
+* [Here](Video-Drafts) are some brief video tutorials.
 * [Here](Screenshots) are some screenshots of A→Z+T.
-* More screenshots, of [Transcription task with comparison of tone groups](https://github.com/kent-rasmussen/azt/wiki/Transcription-page-with-comparison-of-tone-groups)
+* More screenshots, of [Transcription task with comparison of tone groups](Transcription-page-with-comparison-of-tone-groups)
 
 [A→Z+T]:  https://github.com/kent-rasmussen/azt
 [WeSay]:  https://software.sil.org/wesay/
