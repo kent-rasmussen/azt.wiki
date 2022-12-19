@@ -49,7 +49,12 @@ If you absolutely regret a tone frame you have set up, all your frames are store
   - You can test a frame with more words, more quickly, by doing some sorting in [A→Z+T].
   - confirm that word-frame combinations look OK, and
   - confirm that most words work in each of the frames. If a frame has many words that don't work in it, you should probably replace it.
-  - ATTENTION: to **confirm your tone frames** will give you what you need for tone analysis, do one syllable profile of about 25 words in each of your proposed frames, for each of nouns and verbs. Record all that data, then  ([send this data to me](<mailto:kent_rasmussen@sil.org?subject=A→Z+T%20to%20confirm%20frames>) (or someone else who can confirm this for you) **_before_ doing a lot more sorting**.
+  - ATTENTION: to **confirm your tone frames** will give you what you need for tone analysis:
+    - do one syllable profile of about 25 words
+      - in each of your proposed frames,
+      - for each of nouns and verbs.
+    - Record all that data, then
+    - ([send this data to me](<mailto:kent_rasmussen@sil.org?subject=A→Z+T%20data%20to%20confirm%20frames>) (or someone else who can confirm this for you) **_before_ doing a lot more sorting**.
 
 [A→Z+T]:  https://github.com/kent-rasmussen/azt
 [WeSay]:  https://software.sil.org/wesay/
