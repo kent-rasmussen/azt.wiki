@@ -5,10 +5,13 @@
   - collecting categorical judgments before assigning value to any item or group.
 
 # Practical
+* See [Updating] to use the most recent version of [A→Z+T]
+* See (Updating) to use the most recent version of [A→Z+T]
+* See Updating to use the most recent version of [A→Z+T]
 * [Here](UI) are some notes on the user interface.
 * Information on [Tone Frames](ToneFrames) in [A→Z+T].
 * [Here](Video-Drafts) are some brief video tutorials.
-* [Here](Screenshots) are some screenshots of A→Z+T.
+* [Here](Screenshots) are some screenshots of [A→Z+T].
 * More screenshots, of [Transcription task with comparison of tone groups](Transcription-page-with-comparison-of-tone-groups)
 
 [A→Z+T]:  https://github.com/kent-rasmussen/azt
