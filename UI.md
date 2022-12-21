@@ -31,7 +31,7 @@ Both axes on this table also have "Next" buttons, to allow quick navigation to a
 ### Some advanced functions are in a menu
 I have deliberately hidden the menu, to keep people from being distracted by it, but also to keep advanced functions for advanced users. Some of the functions there are needed, but not by most people, and certainly not most of the time.
 
-Right click almost anywhere on the main screen to get a context menu, and select "Show Menus", and they will appear.
+**Right click on the main screen** to get a context menu, and select "Show Menus", and they will appear.
 
 The Advanced menu items should all be recoverable (Even "Change to another database"), but it might not be obvious how to do that, especially if a user has already selected one of these menu items in error.
 
