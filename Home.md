@@ -1,4 +1,4 @@
-A-Z+T# Philosophical
+# Philosophical
 * [Here](pdf/Design%20Criteria.pdf) is a one page PDF description of my design criteria for [A-Z+T].
 * [Here](pdf/Emic%20First%20Phonology_paper.pdf) is a four page PDF justification of two positions underpinning the work [A-Z+T] is designed to support:
   - starting with data collected in the language of wider communication (LWC).
