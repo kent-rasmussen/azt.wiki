@@ -10,9 +10,9 @@ To update [A→Z+T],
 - If [A→Z+T] loads _changes_, it will give you a brief overview (that you may not understand, don't worryǃ), and give you a button to **restart**.
 
 ## Updating when you have a problem
-There is an update button on the error page, so you easily check for an update before restarting.
+There is an **update button** on the error page, so you easily check for an update before restarting.
 
-If you get stuck on the splash screen, click on the version number to update.
+If you get stuck on the splash screen, **click on the version number** to update.
 
 ### If [A→Z+T] doesn't show you a user interface
 Don't worry, you can still update easily, assuming you cloned [A→Z+T] when you installed (as recommended). In a terminal (in MS Windows, type in the search box: `cmd`):
