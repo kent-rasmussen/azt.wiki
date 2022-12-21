@@ -1,10 +1,10 @@
-For people who want to know what the A→Z+T looks like (without running it, that is), this page provides a number of screenshots.
+For people who want to know what the [A-Z+T] looks like (without running it, that is), this page provides a number of screenshots.
 These will almost certainly go out of date quickly as the user interface changes, but I'll try to keep these relatively current.
 
 These images should be current as of June 2022.
 
 # The Task Main screen
-When you open A→Z+T, you will see (after the splash) the main window for the task you are on, e.g., sorting tone:
+When you open [A-Z+T], you will see (after the splash) the main window for the task you are on, e.g., sorting tone:
 ![Sort Tone task main screen](images/SortT.png)
 The upper left contains prose status, and the right contains a status table, both of which the user is free to ignore. They each probably contain too much information for some users, though also too little for others.
 
@@ -13,7 +13,7 @@ All the user needs to do here is press the big button.
 Much of the above is the same from one task to another, though I try to show only settings relevant the task at hand.
 
 # Sorting Tone
-When you click sort, A→Z+T's internal logic sends you to one of three pages. If you have data to sort, you see this:
+When you click sort, [A-Z+T]'s internal logic sends you to one of three pages. If you have data to sort, you see this:
 
 ![SortT_sort](images/SortT_sort.png)
 
@@ -115,11 +115,11 @@ Once you have filled in all the data, you can see what that looks like on data f
 
 # Changing Databases
 
-On opening A→Z+T for the first time, or when you select "Advanced/Change to another database" in the menu, you will see this dialog:
+On opening [A-Z+T] for the first time, or when you select "Advanced/Change to another database" in the menu, you will see this dialog:
 
 ![New_1](images/New_1.png)
 
-If you have opened databases on this computer in A→Z+T before, you will see them listed also, so you can switch between two or more databases if needed.
+If you have opened databases on this computer in [A-Z+T] before, you will see them listed also, so you can switch between two or more databases if needed.
 
 If you select "Start work on a new language" you will see this:
 
@@ -140,3 +140,9 @@ And if you select "Select another database on my computer", you will see a dialo
 You may need to enter the directory and select on the LIFT file, like this:
 
 ![New_HDfile](images/New_HDfile.png)
+
+[A-Z+T]:  https://github.com/kent-rasmussen/azt
+[WeSay]:  https://software.sil.org/wesay/
+[FLEx]: https://software.sil.org/fieldworks/
+[LIFT]: https://code.google.com/archive/p/lift-standard/
+[CAWL]: http://www.comparalex.org/resources/SIL%20Comparative%20African%20Word%20List.pdf
