@@ -3,6 +3,9 @@ These will almost certainly go out of date quickly as the user interface changes
 
 These images should be current as of June 2022.
 
+# First Run
+The first time you run [A-Z+T], you need to tell it what database you want to work on (see (#changing-databases), below).
+
 # The Task Main screen
 When you open [A-Z+T], you will see (after the splash) the main window for the task you are on, e.g., sorting tone:
 ![Sort Tone task main screen](images/SortT.png)
