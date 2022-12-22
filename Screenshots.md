@@ -60,11 +60,11 @@ You can select which field the frame should apply to (plural and imperative will
 
 ![DFlxlc](images/DF_lxlc.png)
 
-To fill in what you want before the lexical form, click to the left of <xyz word> to get this dialog:
+To fill in what you want before the lexical form, click to the left of \<xyz word\> to get this dialog:
 
 ![DFlangBefore](images/DF_langBefore.png)
 
-To fill in what you want after the lexical form, click to the right of <xyz word> to get this dialog:
+To fill in what you want after the lexical form, click to the right of \<xyz word\> to get this dialog:
 
 ![DFglAfter](images/DF_glAfter.png)
 
