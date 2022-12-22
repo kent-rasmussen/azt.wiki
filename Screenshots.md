@@ -8,10 +8,15 @@ The first time you run [A-Z+T], you need to tell it what database you want to wo
 
 # The Task Main screen
 When you open [A-Z+T], you will see (after the splash) the main window for the task you are on, e.g., sorting tone:
-![Sort Tone task main screen](images/SortT.png)<!--update this!-->
-The upper left contains prose status, and the right contains a status table, both of which the user is free to ignore. They each probably contain too much information for some users, though also too little for others.
+![Sort Tone task main screen](images/SortT.png)
 
-All the user needs to do here is press the big button.
+The upper left contains prose status, and the right contains a status table, both of which the user is free to ignore. All the user needs to do here is press the big button to start the task. If you want to change any settings before doing that, see [Changing Settings](#changing-settings), below.
+
+If you want more details, you can get the following status table version through the `Show details` context menu item:
+
+![Sort Tone task main screen](images/SortT_details.png)
+
+Each version of this table probably contain too much information for some users, though also too little for others.
 
 Much of the above is the same from one task to another, though I try to show only settings relevant the task at hand.
 
