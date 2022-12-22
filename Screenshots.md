@@ -122,7 +122,10 @@ On opening [A-Z+T] for the first time, or when you select "Advanced/Change to an
 
 ![New_1](images/New_1.png)
 
+## A Language you have worked on before in [A-Z+T]
 If you have opened databases on this computer in [A-Z+T] before, you will see them listed also, so you can switch between two or more databases if needed.
+
+## A New Database
 
 If you select "Start work on a new language" you will see this:
 
@@ -130,12 +133,15 @@ If you select "Start work on a new language" you will see this:
 
 Enter your ISO 639-3 code, and the rest of the setup is mostly automatic.
 
+## A Database you have on a USB drive repository
+
 If you select "Copy work from a USB drive", you will see a dialog to select a folder:
 
 ![New_USB.png](images/New_USB.png)
 
 Select the USB drive where your repository is, then select the folder that contains the repository (as in this image).
 
+## A Database on your computer, that you haven't work on in [A-Z+T] before
 And if you select "Select another database on my computer", you will see a dialog to select a file:
 
 ![New_HD](images/New_HD.png)
@@ -143,6 +149,8 @@ And if you select "Select another database on my computer", you will see a dialo
 You should enter the directory and select on the LIFT file, like this:
 
 ![New_HDfile](images/New_HDfile.png)
+
+## A Demo Database
 
 If you want to **create** a demo database, select "Make a demo database to try out A-Z+T", and it will load the demo template (currently the CAWL template) and then you will see a dialog to select a file:
 
