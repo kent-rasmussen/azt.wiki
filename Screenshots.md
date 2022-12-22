@@ -40,39 +40,42 @@ In any Task, there is a "Tasks" button in the upper right, which gives the user 
 
 If you click on 'Analyze' in the upper right (or come here from an analysis task), you will see something like this:
 
-![Analysis Tasks](images/TC_analysis.png)<!--update this!-->
+![Analysis Tasks](images/TC_analysis.png)
 
 Each of these has a big 'Reports' button, which gives you this page:
 
 ![Reports](images/TC_reports.png)
 
-# Defining a new Tone Frame<!--update this whole section!-->
+# Defining a new Tone Frame
 
 When you ask (or are asked) to define a tone frame, you first get a request for its name:
 
-![DFname](images/DF_name.png)<!--update this!-->
+![DFname](images/DF_name.png)
 
 You are then presented with a blank frame to fill in as you like:
 
-![DFname](images/DF_nameonly.png)<!--update this!-->
+![DFname](images/DF_nameonly.png)
 
 You can select which field the frame should apply to (plural and imperative will also be here, if in your database):
 
-![DFlxlc](images/DF_lxlc.png)<!--update this!-->
+![DFlxlc](images/DF_lxlc.png)
 
 To fill in what you want before the lexical form, click to the left of <xyz word> to get this dialog:
 
-![DFlangBefore](images/DF_langBefore.png)<!--update this!-->
+![DFlangBefore](images/DF_langBefore.png)
 
 To fill in what you want after the lexical form, click to the right of <xyz word> to get this dialog:
 
-![DFglAfter](images/DF_glAfter.png)<!--update this!-->
+![DFglAfter](images/DF_glAfter.png)
 
-Describe filling this in, and getting examples, then finish with the following:
+You can skip a gloss language by clicking `X`, resulting in this kind of window:
+![DF_glossSkipped](images/DF_glossSkipped.png)
 
-Once you have filled in all the data, you can see what that looks like on data from your database, including where you have put spaces (or not) to separate words. Each time you click "Get Example" you get another example, so you can thoroughly test this frame on lots of lexical items before moving on:
+Once you have filled in all the appropriate fields, you can see what that looks like on data from your database, including where you have put spaces (or not) to separate words. Each time you click `Get Example` you get another example, so you can thoroughly test this frame on lots of lexical items before moving on:
 
-![DFname](images/DF_exwData.png)<!--update this!-->
+![DFname](images/DF_exwData.png)
+
+Once you select `Use \<name\> tone frame`, A-Z+T will put that tone frame definition into your settings, and set it as the current frame. Removing or editing it at this point will require expert help for most people.
 
 # Selecting a LIFT Database
 
