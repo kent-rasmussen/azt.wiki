@@ -4,7 +4,7 @@ These will almost certainly go out of date quickly as the user interface changes
 These images should be current as of June 2022.
 
 # First Run
-The first time you run [A-Z+T], you need to tell it what database you want to work on (see (#changing-databases), below).
+The first time you run [A-Z+T], you need to tell it what database you want to work on (see [Selecting a LIFT database](#selecting-a-lift-database), below).
 
 # The Task Main screen
 When you open [A-Z+T], you will see (after the splash) the main window for the task you are on, e.g., sorting tone:
@@ -116,7 +116,7 @@ Once you have filled in all the data, you can see what that looks like on data f
 
 ![DFname](images/DF_exwData.png)
 
-# Changing Databases
+# Select a LIFT Database
 
 On opening [A-Z+T] for the first time, or when you select "Advanced/Change to another database" in the menu, you will see this dialog:
 
