@@ -75,7 +75,7 @@ Once you have filled in all the appropriate fields, you can see what that looks 
 
 ![DFname](images/DF_exwData.png)
 
-Once you select `Use \<name\> tone frame`, A-Z+T will put that tone frame definition into your settings, and set it as the current frame. Removing or editing it at this point will require expert help for most people.
+Once you select `Use <name> tone frame`, A-Z+T will put that tone frame definition into your settings, and set it as the current frame. Removing or editing it at this point will require expert help for most people.
 
 # Selecting a LIFT Database
 
