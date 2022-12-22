@@ -3,12 +3,12 @@ These will almost certainly go out of date quickly as the user interface changes
 
 These images should be current as of June 2022.
 
-# First Run
+### First Run
 The first time you run [A-Z+T], you need to tell it what database you want to work on (see [Selecting a LIFT database](#selecting-a-lift-database), below).
 
 # The Task Main screen
 When you open [A-Z+T], you will see (after the splash) the main window for the task you are on, e.g., sorting tone:
-![Sort Tone task main screen](images/SortT.png)
+![Sort Tone task main screen](images/SortT.png)<!--update this!-->
 The upper left contains prose status, and the right contains a status table, both of which the user is free to ignore. They each probably contain too much information for some users, though also too little for others.
 
 All the user needs to do here is press the big button.
@@ -20,60 +20,13 @@ When you click sort, [A-Z+T]'s internal logic sends you to one of three pages. I
 
 ![SortT_sort](images/SortT_sort.png)
 
-Then, if you have sort groups unverifyied, you see this:
+Then, if you have sort groups unverified, you see this:
 
 ![SortT_verify](images/SortT_verify.png)
 
 Then, if you have any groups that are not marked as distinct, you see this:
 
 ![SortT_join](images/SortT_join.png)
-
-# Changing settings
-If one is so inclined to change settings, there are two basic principles:
-1. click on a table cell to go there
-2. click where a setting is displayed to change it.
-
-All options depend on what is actually in your database (e.g., glossing languages, lexical category labels, and syllable profiles).
-
-For instance, the first line is the user interface language, which is English above. click on that to get a this dialog, so select another:
-
-![UIlang](images/Q_UIlang.png)
-
-The second line is the language being analyzed. If it isn't named (if it says "Language with code [xyz]"), the click on it to get this dialog, to give it a name:
-
-![langname](images/Q_langname.png)
-
-If the language has already been named, and if there are multiple (non-gloss) languages in your database, clicking on it lets you choose between them:
-
-![UIlang](images/Q_analang.png)
-
-Clicking on the "Meanings in ..." line gives you this (if you click on the first language):
-
-![Gloss1](images/Q_gloss1.png)
-
-or this (if you click on the second language):
-
-![Gloss2](images/Q_gloss2.png)
-
-Clicking on the syllable profile gives this:
-
-![profile](images/Q_profile.png)
-
-Clicking on the lexical category gives this:
-
-![ps](images/Q_ps.png)
-
-Clicking on Tone (or Consonants or Vowels depending on which page you're on) gives this:
-
-![CVT](images/Q_cvt.png)
-
-Clicking on the check/frame gives this:
-
-![Frames](images/Q_frame.png)
-
-Clicking on the framed group gives this:
-
-![Groups](images/Q_group.png)
 
 # The Task Chooser
 In any Task, there is a "Tasks" button in the upper right, which gives the user access to the task chooser, which is divided into three sections. Each of these has buttons relevant to the progress of your project (i.e., initially, fewer than in these screenshots). If you come there from a data collection task, you will see something like this:
@@ -82,39 +35,39 @@ In any Task, there is a "Tasks" button in the upper right, which gives the user 
 
 If you click on 'Analyze' in the upper right (or come here from an analysis task), you will see something like this:
 
-![Analysis Tasks](images/TC_analysis.png)
+![Analysis Tasks](images/TC_analysis.png)<!--update this!-->
 
 Each of these has a big 'Reports' button, which gives you this page:
 
 ![Reports](images/TC_reports.png)
 
-# Defining a new Tone Frame
+# Defining a new Tone Frame<!--update this whole section!-->
 
 When you ask (or are asked) to define a tone frame, you first get a request for its name:
 
-![DFname](images/DF_name.png)
+![DFname](images/DF_name.png)<!--update this!-->
 
 You are then presented with a blank frame to fill in as you like:
 
-![DFname](images/DF_nameonly.png)
+![DFname](images/DF_nameonly.png)<!--update this!-->
 
 You can select which field the frame should apply to (plural and imperative will also be here, if in your database):
 
-![DFlxlc](images/DF_lxlc.png)
+![DFlxlc](images/DF_lxlc.png)<!--update this!-->
 
 To fill in what you want before the lexical form, click to the left of <xyz word> to get this dialog:
 
-![DFlangBefore](images/DF_langBefore.png)
+![DFlangBefore](images/DF_langBefore.png)<!--update this!-->
 
 To fill in what you want after the lexical form, click to the right of <xyz word> to get this dialog:
 
-![DFglAfter](images/DF_glAfter.png)
+![DFglAfter](images/DF_glAfter.png)<!--update this!-->
 
 Describe filling this in, and getting examples, then finish with the following:
 
 Once you have filled in all the data, you can see what that looks like on data from your database, including where you have put spaces (or not) to separate words. Each time you click "Get Example" you get another example, so you can thoroughly test this frame on lots of lexical items before moving on:
 
-![DFname](images/DF_exwData.png)
+![DFname](images/DF_exwData.png)<!--update this!-->
 
 # Selecting a LIFT Database
 
@@ -163,6 +116,53 @@ Select the language you want to create a demo database for, and A-Z+T will
 N.B.: If you select "Keep this as gloss language", these forms will remain in the gloss fields, as well, so you can see what monolingual glossing would look like.
 
 N.B.: To **use** this database in the future, just select it from the list. As a Demo, A-Z+T does not assume you will want that database on next boot.
+
+# Changing settings
+If one is so inclined to change settings, there are two basic principles:
+1. click on a table cell to go there
+2. click where a setting is displayed to change it.
+
+All options depend on what is actually in your database (e.g., glossing languages, lexical category labels, and syllable profiles).
+
+For instance, the first line is the user interface language, which is English above. click on that to get a this dialog, so select another:
+
+![UIlang](images/Q_UIlang.png)
+
+The second line is the language being analyzed. If it isn't named (if it says "Language with code [xyz]"), the click on it to get this dialog, to give it a name:
+
+![langname](images/Q_langname.png)
+
+If the language has already been named, and if there are multiple (non-gloss) languages in your database, clicking on it lets you choose between them:
+
+![UIlang](images/Q_analang.png)
+
+Clicking on the "Meanings in ..." line gives you this (if you click on the first language):
+
+![Gloss1](images/Q_gloss1.png)
+
+or this (if you click on the second language):
+
+![Gloss2](images/Q_gloss2.png)
+
+Clicking on the syllable profile gives this:
+
+![profile](images/Q_profile.png)
+
+Clicking on the lexical category gives this:
+
+![ps](images/Q_ps.png)
+
+Clicking on Tone (or Consonants or Vowels depending on which page you're on) gives this:
+
+![CVT](images/Q_cvt.png)
+
+Clicking on the check/frame gives this:
+
+![Frames](images/Q_frame.png)
+
+Clicking on the framed group gives this:
+
+![Groups](images/Q_group.png)
 
 [A-Z+T]:  https://github.com/kent-rasmussen/azt
 [WeSay]:  https://software.sil.org/wesay/
