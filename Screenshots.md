@@ -116,7 +116,7 @@ Once you have filled in all the data, you can see what that looks like on data f
 
 ![DFname](images/DF_exwData.png)
 
-# Select a LIFT Database
+# Selecting a LIFT Database
 
 On opening [A-Z+T] for the first time, or when you select "Advanced/Change to another database" in the menu, you will see this dialog:
 
