@@ -140,9 +140,19 @@ And if you select "Select another database on my computer", you will see a dialo
 
 ![New_HD](images/New_HD.png)
 
-You may need to enter the directory and select on the LIFT file, like this:
+You should enter the directory and select on the LIFT file, like this:
 
 ![New_HDfile](images/New_HDfile.png)
+
+If you want to **create** a demo database, select "Make a demo database to try out A-Z+T", and it will load the demo template (currently the CAWL template) and then you will see a dialog to select a file:
+
+![New_Demo](images/New_Demo.png)
+
+Select the language you want to create a demo database for, and A-Z+T will
+- create a database for you with forms populated from the CAWL gloss entries for that language (this takes time).
+- Restart with that database.
+N.B.: If you select "Keep this as gloss language", these forms will remain in the gloss fields, as well, so you can see what monolingual glossing would look like.
+N.B.: To use this database in the future, just select it from the list. As a Demo, A-Z+T does not assume you will want that database on next boot.
 
 [A-Z+T]:  https://github.com/kent-rasmussen/azt
 [WeSay]:  https://software.sil.org/wesay/
