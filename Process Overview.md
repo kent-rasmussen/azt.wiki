@@ -6,4 +6,4 @@ This chart is intended to visualize the process of
 - separating each slice into groups according to the correlation of values across frames
 - correlating groups in one slice with groups in other slices
 
-![AZT Process Flow Chart](images/AZT Process Flow Chart.png)
+![AZT Process Flow Chart](images/AZT%20Process%20Flow%20Chart.png)
