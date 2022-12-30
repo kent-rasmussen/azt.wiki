@@ -1,3 +1,5 @@
+# See first [What A-Z+T Does and Doesn't Do](WhatAZTdoes)
+
 # Philosophical
 * [Here](pdf/Design%20Criteria.pdf) is a one page PDF description of my design criteria for [A-Z+T].
 * [Here](pdf/Emic%20First%20Phonology_paper.pdf) is a four page PDF justification of two positions underpinning the work [A-Z+T] is designed to support:
@@ -12,6 +14,9 @@
 * [Here](Video-Drafts) are some brief video tutorials.
 * [Here](Screenshots) are some screenshots of [A-Z+T].
 * More screenshots, of [Transcription task with comparison of tone groups](Transcription-page-with-comparison-of-tone-groups)
+
+# Organizing your program
+* See [this](Grammatical-Category-Order) for info on which words to study first.
 
 [A-Z+T]:  https://github.com/kent-rasmussen/azt
 [WeSay]:  https://software.sil.org/wesay/

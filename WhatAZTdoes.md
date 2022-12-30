@@ -1,0 +1,33 @@
+# What AZT will and won't do for you
+
+## AZT will
+- Given a lexicon and a set of frames for a part of speech,
+  - present users with a series of (somewhat naively) constructed utterances
+    - consisting of the lexemes in the frame,
+    - for comparison in a given frame/context.
+- Help users to
+  - sort lexical items in that context,
+  - verify each sort group has the same (and removing those that are not)
+    - surface tone pattern
+    - consonant
+    - vowel
+  - join groups that were separated but which are pronounced the same,
+  - do the above cyclically until users are satisfied that
+    - groups are each one thing, and
+    - each are different from the others.
+- Store judgments from the above sorting in LIFT database
+- Allow easy recording, to meaningfully named sound files, linked to LIFT database
+- help users rename sorted groups
+  - adding transcription to surface tone sort groups
+  - adding or changing glyphs for consonant and vowel sort groups
+- Draft underlying tone groups, based on sorting across all frames.
+- Allow users to join and rename draft underlying tone groups
+- Output reports of the above to Xlingpaper (which can output to pdf, html, and others).
+
+## AZT will not
+- Confirm that your lift database is consistent in spelling, apart from the specific checks run by users.
+- Confirm that *any* field is correctly marked for language.
+- Confirm that senses are correctly marked for grammatical category.
+- Make frames for you, nor help you decide what makes a good tone frame
+- Decide for you which draft underlying form groups should be joined
+- Hypothesize underlying forms for any morpheme, nor test your hypotheses.

@@ -1,0 +1,287 @@
+# *Todo - AZT*
+
+# General efficiency issues
+# *Remove all build fns, replace with try blocks*
+
+## Make lift class more OO
+- Method to return senses, etc as objects, use those internally and elsewhere
+- Find and modify object nodes, rather than getting and putting text
+  - How to manage the question of when you make the empty node?
+    - if logic assumes a node object to write to, no object could break it.
+    - If it doesn't get filled with info, are we just creating lots of empty nodes?
+    - we could maybe have an attribute to mark modified, remove those without?
+      - when would this be? not on all lift writes, as they are frequent...
+- How to superclass XML nodes?
+- Use classes for entry, sense, example, etc
+- Distinguish examples by language form@lang/text
+  - (Location and?) tone form fields should be coded by analang, so multiple languages can store distinguishable data in the same example (is this a good idea?)
+  - Think through whether we want a frame and/or example with a different name for each language... Probably not
+
+## How much of the formatting object is really necessary?
+   ✔ What could be replaced by methods?
+   ✔ Methods could ask or set, as with other methods
+   ✔ Would methods be more or less efficient?
+
+## What other modules could should be able to be run independently?
+
+## Consider a lift merge function in lift.py,
+- take a three way merge between lift files, maybe with origin.
+- For each guide, check everything not in a sense, for each sense check is intervals, except for identifiers for examples.
+- Wherever something has added to one, add to outcome. Do easy stuff first, then limit to others.
+- The stuff I was looking at today should be done automatically.*
+
+# Documentation issues
+
+## Background preparation to do
+- Look at parts of speech, and decide what are likely good frames
+- Either based on the family, related languages, or on what is known if the language itself.
+- Think through recording needs and equipment, including environment and training required.
+
+## A-Z+T 1.0 release stoppers (parsing)
+
+# Papercuts
+- Read and write lift/header attributes creator, date?
+- Not die from beginning if git user info isn't specified
+- New project needs to have git init, or else not die
+- Git ignore *must* be complète before first commit, it will take in unwanted files!
+
+# UI issues
+- Parse page needs to ask about nouns and verbs at the same time, and be ready for a word that fits both (2 senses?)
+- offer list of options to select
+- Will need to have an "other" button.
+  - activates automatically if nothing parses off of citation form
+  - gives a fill in option for second form (and ps?)
+  - will need a repair strategy if a bad morpheme set gets saved, or a bad ps
+    - maybe load each time, so values not present get lost (once fixed)
+- Do ALL parsing behind the scenes
+- Parser: make a UI to change/assign which LIFT fields to use for pl and imp forms*
+  - This is needed for whatever other secondary forms are used, or for other names than already in AZT
+  - Do you have a X form field already?
+    - If yes, click in its name below
+    - If not, click on "No; make me a X field now"
+  - l could be a pseudonym for whatever secondary form shows nounhood, imp for whatever secondary form shows verbhood
+- Parser: UI ideas
+  - Have a page with two scrolling columns, for noun options and verb options.
+  - For each, list options to select, populated from options built from known prefixes and suffixes for citation and plural or imperative (add and remove as appropriate).
+  - User selects the correct second form, and AZT does all the calculation behind the scenes, including populating lc, pl, and/or imp, modifying/creating lx, and setting the part of speech --then presenting the next word.
+  - Selection would destroy both scrolling frames, maybe the whole window.
+  - AZT also has a "none of these" button under each column, which brings up another window, just type in secondary form.
+  - Don't do this:
+    - What letters don't change between the plural and singular forms? Button for range (1, len(x)) letters missing from front and back, then all combos, right? Scroll this list, as there will be many options. When user selects one, a second frame opens with that root surrounded by prefix and plural boxes, asking the user what other letters are needed to build the plural/imperative form? Also toggle for which form it is we're building.
+  - This second page will do the same manipulation of lift file, but also, all this info gets stored in the known affixes file, for use in presenting options to the user for future words.
+
+# New settings (for morphology, sensitive to subcategories)
+- Store pairs of affixes from object
+
+# Parsing objects/classes
+- Parsing needs to happen before CV sorting, but the the forms need to be kept in sync during sorting, or else the parsing will need to be redone
+- CV parse: replace s in multiple forms - Use rx.split() re.sub, etc
+- Forms to search should be lexemes, so we get root C and V positioning
+  - We really should optimize this better, if it is to be run often...
+- CV: Look at string replacement methods, see if any work for number of occurrences
+Use new and old values for replacement
+  - use replace to take changes from one and put to the other?
+  - Keep lx up to date with lc, pl imp
+- Do something with stem type field
+
+
+## Affix collector
+- find common and uncommon segments of lx/lc/pl/imp
+  - on boot
+  - on parse
+  - even if we can't pair affixes (if lx is parsed, but only one form)
+    - between lx and pl/imp only
+    - between lx and lc only
+- Make subcategories used in ps profile logic, including all option
+  - Subcategories start hypersplit, get joined later
+- Track nouns v verbs
+- track correspondence between lc affixes and pl/imp affixes  
+  - in the settings
+    - so users can fix
+    - so users can screw them up?
+- Parser: Method to derive affix drafts:
+  - form.split(sep=root)
+  - Assume no reduplication
+  - [0] is pfx, [1] is suffix
+  - If Len()>2, error msg
+  - Try string. Split in the old form, join with old and new as delimiters, as appropriate
+
+## Parser: Fn to parse forms
+- This will *not* change the data fields. It only populates/changes the analysis in the lx field and the affix fields, so mistakes here should always be recoverable.
+
+### Objectives:
+- Need to parse lx and lc, pl and imp.
+- Populate affix fields
+
+### Procedure (assuming two forms to compare):
+- if lx and (lc or second form), but no affix defns:
+  - Import method first (build confirmed affixes)
+- If no lc, move lx to lc.
+- If no lx:
+  - If second form:
+    - Parse using lc and pl (for nouns, imp for verbs).
+      - Import known affixes method
+      - Known affix method next
+      - lcs method last (bc requires user confirmation, will be required for all new affixes)
+
+### Procedure for one form only:
+- Make list of root hypotheses: form less affixes
+- For each, suggest rh plus other form affixes
+- If -$, remove '-' and build argroot
+- If ^-, remove '-' and build rootarg
+- use afx.strip('-')?
+- Take user input, and store it.
+
+- lx should be a subset of lc, and maybe pl and imp
+
+### *Parser: object to hold affixes* - Method to build list of affixes for each category (ps dict keyed by each form)
+This should be a dictionary keyed by analang-ps
+Keys lc, imp, and pl each store a list,
+Use lists so that multiple values could be stored and tried by the parser.
+No need to let by analang, as this is rebuilt on run
+Method to add to appropriate list on parse
+
+### *Parser: access and store affix values in each LIFT sense* - Each sense will already be marked for ps, read that
+Field[@type='<form name> affixes']/form [@lang=analang]
+values marked for placement by -x/x-, so the parser could pick it up and use it correctly.
+Value will be picked up by affixes object
+Value stored by parser object (via affix object method?)
+
+### *Parser: import already parsed data* - Before anything else, if any data has an lc superstring of the lx (and they're not the same),
+Put the difference in the affix field,
+Same for second form if there, and also put out error if ps isn't correct for that analysis
+
+### *Parser: Method to subset possible affixes (draft root)* - Filter prefixes by form.startswith(afx), suffixes w endswith(afx)
+afx can be string or tuple of strings (maybe test that first?)
+With two forms, do each, and if any from the one matches one from the other, assume that's your root
+
+### *Parser: check draft analysis against (two) forms* - Not sure this has value
+Iterate over each lc known affix
+  Check if root+affix =lc
+Iterate over each known pl/imp affix
+  Check if root-affix= form
+
+### *Parser: Method to find lcs (draft root):* - Method using two forms
+Find greatest substring of two strings:
++Test SequenceMatcher(None, string1, string2).find_longest_match (from difflib import SequenceMatcher)
++Try with other diff algorithm
++Try answer 13 from https://www.py4u.net/discuss/11777
+
+### *Parser: Method to check lcs hypothesized root* - *Would this ever work, if we try known affixes first*?
+Confirm lcs is root by trying to build forms with known affixes.
+If not:
+  dealing with new affix(es): ask user to confirm parse?
+  segments common to two affixes: this is hard to show without a third form, or at least knowledge of the language family
+  suppletion: this must be resolved manually (skip?)
+At some point we will need a user (who?) to confirm parsing, each time a new affix is found
+Can a substring of that lcs build forms with known affixes?
+
+## Parse I
+- copy lc > pl/imp
+- this assumes NO obligatory morphology
+- this allows NO check for ps
+
+## Parse II
+- select 2 cuts
+- parse lc with gui buttons
+- maybe suggest pl/imp affixes on each?
+
+## Parse III
+- only works where lc has known affixes
+- GUI still requires "other" button
+- Access stored pairs of affixes
+- method to see which are possibly present in lc
+- construct possible alternate (pl/imp) forms for presentation to user
+
+# A-Z+T 1.1
+
+# Papercuts
+- Make `change gloss` task
+- Handle capitalisation well (where users input words with capitals)
+- Should i pull NC from digraphs, and rely on NC=C setting?
+- Look at using "aa' as a digraph, v using VV=V setting do they both give the same v groups? Which one is better in terms of syllable profiles? (They should be the same...)
+- Consider putting AZT repo urls in AZT folder, not language data settings file (unlike the same settings for language data)
+- 'Please wait' has black bars in left and bottom in Windows
+- Sollicit languages (from users or the general populus) that need other scripts
+- Incorporate GSRfL stylesheets to AZT
+  - Catch up XLP stylesheets to GSRfL
+- Try out different fonts, and font variations, in fonts.py, to see which ones work. See if we can run azt in just those fonts, and not have to switch between charis and andika*
+  - http://dmtr.org/ff.php#Font
+
+# Transcriber
+- pause between syllables
+- There's a difference between words, makes shakes now pronounced
+- inappropriate tweak between adjacent letters of same value (should be even tone)
+
+## Alpha example selection
+- start with pictured, then with S1=S2, etc
+- Give a scrollbar of buttons, one for each letter
+- Letter buttons organized like group buttons, to scroll through them until you like one
+- Ultimately output to Jason or whatever the alpha program uses, also to file for loading later to keep working, and for posterity
+
+## AZT 2.0 step 1
+- On clicking "sort", put up a brief set of instructions with a QR code, instructions everyone to go there on their phones.
+- Sort then, according to 2.0 rules. Until everyone is happy, then move on
+- At first, should probably click for each slice of sorting
+- Could have in instruction wall what is being sorted on, in case anyone gets lost, or forgets the basic rules
+
+## Starting a database in a new related language
+- Add second language
+- Keep first language as a second analysis language, or as a gloss? (Have both as options?)
+- Once second analysis is added, can we just switch and continue?
+- Think about outputs, including comparison tables
+- Long term, do I want this as an option (to analyze multiple languages in one database)
+- Or should I rather work on tools to help comparison?
+- Dialect analysis considerations
+  - Glosslang frames could not change, neither in the frame, nor in a given example (without causing problems for the other analang, as there is just one value per glosslang)
+  - so if name and glossing are not the same, make a different frame
+  - This would only apply in a multilingual dictionary when multiple languages have forms in an entry, sharing one or more sense. In this case, glossing should be the same, though all the form fields (lx,lc,pl,imp) could have different values by language
+    - if two languages do not share an entry, they won't share and senses (and therefore won't share any examples), and can have independent glossing.
+  - Not sure if multiple senses just for sense variation between dialects is a good idea.
+    - I don't know that there's a way to show which sense goes with which language.
+      - could have one sense with forms in one language, and another sense with forms in the other.
+        - this would require robust logic to not die on a sense missing a language form.
+    - ?So if you need different definitions or glossing, you probably want different entries; bummer for comparative work.
+  - Also, if we elicit one language through another, at least some of those entries will require (sooner or later) at least tweaks to the glossing/defns. So whatever UI does this we need a way to split an entry by language when doing so, to preserve the original glossing for the other language.
+    - 'which language do you want to change the gloss for?'
+  - Set up frames for dialect analysis
+    - We can use the same tone frames if they work in each dialect, or
+      - A frame would have multiple analang forms, which would simply be ignored when not requested (as either analang or glosslang for the other)
+    - simply define other frames, and some will have some languages, and others would have others.
+    - This would mean that frames would continue to *not* be coded for language, other than storing language frame coded by analang code.
+    - To do this, would need a modify frame page, to add new analang data (should keep glosses unmodifiable)
+      - This same page could change the frame name
+  - I should need to think through how to do multiple analangs in reports
+
+# Installation issues
+- Why is numpy not installing for win_amd64?
+- Copy modules to AZT modules dir for windows users
+- Figure out how to add icon to windows shortcut
+  - may be a naming character problem
+
+# Sort Orders
+- How to tell the computer in UI which should precede others
+  - Showing in order
+  - Where to store that
+
+# Frame Editor
+- Change frame name?
+- Would need to iterate across lift, for all profiles
+- Do I want to allow modification of frame content?
+- Copy of existing frame? Error on same name....
+- Sourced by window listing frame names and forms
+- Name change in toneframe, status, and lift
+- N.B. : this will be powerful, and to be done with care, at it will change the location field for entries in your database.
+- Maybe add a check against doing this when it would damage something?
+- Lots of frames; is 24 much?
+  - How to investigate these questions without multiplying so many frames?
+  - How to show only relevant frames
+- Header buttons should hide the column or row, come back on a "show all" button in corner
+
+# Hardware
+- Can we facilitate the purchase of a lot for people who can front the money?
+   # Pi w keyboard: check out current options for CPU, ram
+   # Projector usb-C, ?with battery backup
+   # Battery: large capacity, usb-C
+   # <$200
+   # Mouse
