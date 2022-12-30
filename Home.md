@@ -1,4 +1,4 @@
-# See first [What A-Z+T Does and Doesn't Do](What-AZT-does)
+See first [What A-Z+T Does and Doesn't Do](What-AZT-does)
 
 # Philosophical
 * [Here](pdf/Design%20Criteria.pdf) is a one page PDF description of my design criteria for [A-Z+T].
