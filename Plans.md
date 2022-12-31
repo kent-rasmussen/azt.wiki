@@ -1,7 +1,7 @@
-# *Todo - AZT*
+# Todo - AZT
 
 # General efficiency issues
-# *Remove all build fns, replace with try blocks*
+- Remove all build fns, replace with try blocks
 
 ## Make lift class more OO
 - Method to return senses, etc as objects, use those internally and elsewhere
@@ -18,9 +18,9 @@
   - Think through whether we want a frame and/or example with a different name for each language... Probably not
 
 ## How much of the formatting object is really necessary?
-   ✔ What could be replaced by methods?
-   ✔ Methods could ask or set, as with other methods
-   ✔ Would methods be more or less efficient?
+- What could be replaced by methods?
+- Methods could ask or set, as with other methods
+- Would methods be more or less efficient?
 
 ## What other modules could should be able to be run independently?
 
@@ -37,15 +37,15 @@
 - Either based on the family, related languages, or on what is known if the language itself.
 - Think through recording needs and equipment, including environment and training required.
 
-## A-Z+T 1.0 release stoppers (parsing)
+# A-Z+T 1.0 release stoppers (parsing)
 
-# Papercuts
+## Papercuts
 - Read and write lift/header attributes creator, date?
 - Not die from beginning if git user info isn't specified
 - New project needs to have git init, or else not die
 - Git ignore *must* be complète before first commit, it will take in unwanted files!
 
-# UI issues
+## UI issues
 - Parse page needs to ask about nouns and verbs at the same time, and be ready for a word that fits both (2 senses?)
 - offer list of options to select
 - Will need to have an "other" button.
@@ -70,10 +70,37 @@
     - What letters don't change between the plural and singular forms? Button for range (1, len(x)) letters missing from front and back, then all combos, right? Scroll this list, as there will be many options. When user selects one, a second frame opens with that root surrounded by prefix and plural boxes, asking the user what other letters are needed to build the plural/imperative form? Also toggle for which form it is we're building.
   - This second page will do the same manipulation of lift file, but also, all this info gets stored in the known affixes file, for use in presenting options to the user for future words.
 
-# New settings (for morphology, sensitive to subcategories)
+## New settings (for morphology, sensitive to subcategories)
 - Store pairs of affixes from object
 
-# Parsing objects/classes
+## Functional Structure
++ Word Collection (lc)
+  + Record (lc)
+  + ToneFrames (lc)
+  + Syllable Profile Analysis (lc)
+    + SortT (lc)
+      + RecordT (lc)
+      + TranscribeT (lc)
+- Parsing functions
+  - Either of
+    - ParseB (if clickable second form)
+    - Collect 2nd forms (pl/imp)
+      - ParseA (on the basis of typed second form)
+  - produces these outputs:
+    - output: lx analysis
+    - output: second form (clicked or typed)
+    - output: part of speech
+  - allows these functions:
+    - Record second forms
+    - Syllable Profile Analysis (lx/pl/imp)
+      - SortV (lx/pl/imp)
+      - SortC (lx/pl/imp)
+      - ToneFrames (lx/pl/imp)
+        - SortT (lx/pl/imp)
+          - RecordT (lc)
+          - TranscribeT (lc)
+
+## Parsing objects/classes
 - Parsing needs to happen before CV sorting, but the the forms need to be kept in sync during sorting, or else the parsing will need to be redone
 - CV parse: replace s in multiple forms - Use rx.split() re.sub, etc
 - Forms to search should be lexemes, so we get root C and V positioning
@@ -85,7 +112,7 @@ Use new and old values for replacement
 - Do something with stem type field
 
 
-## Affix collector
+### Affix collector
 - find common and uncommon segments of lx/lc/pl/imp
   - on boot
   - on parse
@@ -106,7 +133,7 @@ Use new and old values for replacement
   - If Len()>2, error msg
   - Try string. Split in the old form, join with old and new as delimiters, as appropriate
 
-## Parser: Fn to parse forms
+### Parser: Fn to parse forms
 - This will *not* change the data fields. It only populates/changes the analysis in the lx field and the affix fields, so mistakes here should always be recoverable.
 
 ### Objectives:
@@ -195,7 +222,7 @@ Can a substring of that lcs build forms with known affixes?
 
 # A-Z+T 1.1
 
-# Papercuts
+## Papercuts
 - Make `change gloss` task
 - Handle capitalisation well (where users input words with capitals)
 - Should i pull NC from digraphs, and rely on NC=C setting?
@@ -208,12 +235,28 @@ Can a substring of that lcs build forms with known affixes?
 - Try out different fonts, and font variations, in fonts.py, to see which ones work. See if we can run azt in just those fonts, and not have to switch between charis and andika*
   - http://dmtr.org/ff.php#Font
 
-# Transcriber
+## Transcriber
 - pause between syllables
 - There's a difference between words, makes shakes now pronounced
 - inappropriate tweak between adjacent letters of same value (should be even tone)
 
-## Alpha example selection
+## Project organization and status
+Table somewhere to report status on a higher level
+  - ps v profile
+  - some 'done' value for each of C, V, and tone
+    - Sort: number of checks with
+      - no tosort
+      - all verified groups
+      - no tojoin
+    - Name: number of checks with
+      - no integer groups
+    - Record: number of checks with
+      - recorded True?
+  - if group names listed, should be in same order
+  - allows *click to go there* (could replace task chooser)
+
+
+## Alphabet chart example selection
 - start with pictured, then with S1=S2, etc
 - Give a scrollbar of buttons, one for each letter
 - Letter buttons organized like group buttons, to scroll through them until you like one
