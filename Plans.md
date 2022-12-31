@@ -78,6 +78,8 @@
 - [x] Record (lc)
 - [x] ToneFrames (lc)
 - [x] Syllable Profile Analysis (lc)
+  - [x] SortV (lc)
+  - [x] SortC (lc)
   - [x] SortT (lc)
     - [x] RecordT (lc)
     - [x] TranscribeT (lc)
@@ -97,8 +99,8 @@
       - [ ] SortC (lx/pl/imp)
       - [ ] ToneFrames (lx/pl/imp)
         - [ ] SortT (lx/pl/imp)
-          - [ ] RecordT (lc)
-          - [ ] TranscribeT (lc)
+          - [ ] RecordT (lx/pl/imp)
+          - [ ] TranscribeT (lx/pl/imp)
 
 ## Parsing objects/classes
 - Parsing needs to happen before CV sorting, but the the forms need to be kept in sync during sorting, or else the parsing will need to be redone
