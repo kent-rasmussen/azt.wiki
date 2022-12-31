@@ -74,31 +74,31 @@
 - Store pairs of affixes from object
 
 ## Functional Structure
-[+] Word Collection (lc)
-  [+] Record (lc)
-  [+] ToneFrames (lc)
-  [+] Syllable Profile Analysis (lc)
-    [+] SortT (lc)
-      [+] RecordT (lc)
-      [+] TranscribeT (lc)
-[-] Parsing functions
-  [-] Either of
-    - ParseB (if clickable second form)
-    - Collect 2nd forms (pl/imp)
-      - ParseA (on the basis of typed second form)
-  [] produces these outputs:
-    - output: lx analysis
-    - output: second form (clicked or typed)
-    - output: part of speech
-  [ ] allows these functions:
-    - Record second forms
-    - Syllable Profile Analysis (lx/pl/imp)
-      - SortV (lx/pl/imp)
-      - SortC (lx/pl/imp)
-      - ToneFrames (lx/pl/imp)
-        - SortT (lx/pl/imp)
-          - RecordT (lc)
-          - TranscribeT (lc)
+- [x] Word Collection (lc)
+- [x] Record (lc)
+- [x] ToneFrames (lc)
+- [x] Syllable Profile Analysis (lc)
+  - [x] SortT (lc)
+    - [x] RecordT (lc)
+    - [x] TranscribeT (lc)
+- [ ] Parsing functions
+  - [ ] Either of
+    - [ ] ParseB (if clickable second form)
+    - [ ] Collect 2nd forms (pl/imp)
+      - [ ] ParseA (on the basis of typed second form)
+  - [ ] produces these outputs:
+    - [ ] output: lx analysis
+    - [ ] output: second form (clicked or typed)
+    - [ ] output: part of speech
+  - [ ] allows these functions:
+    - [ ] Record second forms
+    - [ ] Syllable Profile Analysis (lx/pl/imp)
+      - [ ] SortV (lx/pl/imp)
+      - [ ] SortC (lx/pl/imp)
+      - [ ] ToneFrames (lx/pl/imp)
+        - [ ] SortT (lx/pl/imp)
+          - [ ] RecordT (lc)
+          - [ ] TranscribeT (lc)
 
 ## Parsing objects/classes
 - Parsing needs to happen before CV sorting, but the the forms need to be kept in sync during sorting, or else the parsing will need to be redone
