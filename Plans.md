@@ -74,23 +74,23 @@
 - Store pairs of affixes from object
 
 ## Functional Structure
-+ Word Collection (lc)
-  + Record (lc)
-  + ToneFrames (lc)
-  + Syllable Profile Analysis (lc)
-    + SortT (lc)
-      + RecordT (lc)
-      + TranscribeT (lc)
-- Parsing functions
-  - Either of
+[+] Word Collection (lc)
+  [+] Record (lc)
+  [+] ToneFrames (lc)
+  [+] Syllable Profile Analysis (lc)
+    [+] SortT (lc)
+      [+] RecordT (lc)
+      [+] TranscribeT (lc)
+[-] Parsing functions
+  [-] Either of
     - ParseB (if clickable second form)
     - Collect 2nd forms (pl/imp)
       - ParseA (on the basis of typed second form)
-  - produces these outputs:
+  [] produces these outputs:
     - output: lx analysis
     - output: second form (clicked or typed)
     - output: part of speech
-  - allows these functions:
+  [ ] allows these functions:
     - Record second forms
     - Syllable Profile Analysis (lx/pl/imp)
       - SortV (lx/pl/imp)
