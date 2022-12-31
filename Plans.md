@@ -16,6 +16,8 @@
 - Distinguish examples by language form@lang/text
   - (Location and?) tone form fields should be coded by analang, so multiple languages can store distinguishable data in the same example (is this a good idea?)
   - Think through whether we want a frame and/or example with a different name for each language... Probably not
+  - *Forms to search* should be lexemes, so we get root C and V positioning
+    - We really should optimize this better, if it is to be run often...
 
 ## How much of the formatting object is really necessary?
 - What could be replaced by methods?
@@ -103,18 +105,17 @@
           - [ ] TranscribeT (lx/pl/imp)
 
 ## Parsing objects/classes
+### Sort&Segments
 - Parsing needs to happen before CV sorting, but the the forms need to be kept in sync during sorting, or else the parsing will need to be redone
-- CV parse: replace s in multiple forms - Use rx.split() re.sub, etc
-- Forms to search should be lexemes, so we get root C and V positioning
-  - We really should optimize this better, if it is to be run often...
-- CV: Look at string replacement methods, see if any work for number of occurrences
-Use new and old values for replacement
-  - use replace to take changes from one and put to the other?
-  - Keep lx up to date with lc, pl imp
+  - CV parse: replace s in multiple forms - Use rx.split() re.sub, etc
+  - CV: Look at string replacement methods, see if any work for number of occurrences
+  - Use new and old values for replacement
+    - use replace to take changes from one and put to the other?
+    - Keep lx up to date with lc, pl imp
 - Do something with stem type field
 
 
-### Affix collector
+### Affix collector (do often and cheaply)
 - find common and uncommon segments of lx/lc/pl/imp
   - on boot
   - on parse
@@ -130,10 +131,12 @@ Use new and old values for replacement
     - so users can screw them up?
 - Parser: Method to derive affix drafts:
   - form.split(sep=root)
+    - on boot, assuming a good parse?
   - Assume no reduplication
-  - [0] is pfx, [1] is suffix
+  - [0] is pfx, [1] is suffix:
+    - output this tuple to a dict or list
   - If Len()>2, error msg
-  - Try string. Split in the old form, join with old and new as delimiters, as appropriate
+  - Try string.split in the old form, join with old and new as delimiters, as appropriate (new.join(t.split(sep=old)) works)
 
 ### Parser: Fn to parse forms
 - This will *not* change the data fields. It only populates/changes the analysis in the lx field and the affix fields, so mistakes here should always be recoverable.
