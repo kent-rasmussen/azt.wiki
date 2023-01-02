@@ -1,44 +1,5 @@
 # Todo - AZT
 
-# General efficiency issues
-- Remove all build fns, replace with try blocks
-
-## Make lift class more OO
-- Method to return senses, etc as objects, use those internally and elsewhere
-- Find and modify object nodes, rather than getting and putting text
-  - How to manage the question of when you make the empty node?
-    - if logic assumes a node object to write to, no object could break it.
-    - If it doesn't get filled with info, are we just creating lots of empty nodes?
-    - we could maybe have an attribute to mark modified, remove those without?
-      - when would this be? not on all lift writes, as they are frequent...
-- How to superclass XML nodes?
-- Use classes for entry, sense, example, etc
-- Distinguish examples by language form@lang/text
-  - (Location and?) tone form fields should be coded by analang, so multiple languages can store distinguishable data in the same example (is this a good idea?)
-  - Think through whether we want a frame and/or example with a different name for each language... Probably not
-  - *Forms to search* should be lexemes, so we get root C and V positioning
-    - We really should optimize this better, if it is to be run often...
-
-## How much of the formatting object is really necessary?
-- What could be replaced by methods?
-- Methods could ask or set, as with other methods
-- Would methods be more or less efficient?
-
-## What other modules could should be able to be run independently?
-
-## Consider a lift merge function in lift.py,
-- take a three way merge between lift files, maybe with origin.
-- For each guide, check everything not in a sense, for each sense check is intervals, except for identifiers for examples.
-- Wherever something has added to one, add to outcome. Do easy stuff first, then limit to others.
-- The stuff I was looking at today should be done automatically.*
-
-# Documentation issues
-
-## Background preparation to do
-- Look at parts of speech, and decide what are likely good frames
-- Either based on the family, related languages, or on what is known if the language itself.
-- Think through recording needs and equipment, including environment and training required.
-
 # A-Z+T 1.0 release stoppers (parsing)
 
 ## Papercuts
@@ -48,29 +9,24 @@
 - Git ignore *must* be complète before first commit, it will take in unwanted files!
 
 ## UI issues
-- Parse page needs to ask about nouns and verbs at the same time, and be ready for a word that fits both (2 senses?)
+- Parse page needs to ask about nouns and verbs at the same time
+  - Have a page with two scrolling columns, for noun options and verb options.
+    - For each, list options to select, populated from options built from known prefixes and suffixes for citation and plural or imperative (add and remove as appropriate).
+  - be ready for a word that fits both (2 senses w zero derivation)
+  - pl could be a pseudonym for whatever secondary form shows nounhood, imp for whatever secondary form shows verbhood
+    - should document this usefully somehow
 - offer list of options to select
+  - User selects the correct second form, and AZT does all the calculation behind the scenes, including populating lc, pl, and/or imp, modifying/creating lx, and setting the part of speech --then presenting the next word.
 - Will need to have an "other" button.
+  - AZT also has a "none of these" button under each column, which brings up another window, just type in secondary form.
   - activates automatically if nothing parses off of citation form
   - gives a fill in option for second form (and ps?)
   - will need a repair strategy if a bad morpheme set gets saved, or a bad ps
     - maybe load each time, so values not present get lost (once fixed)
-- Do ALL parsing behind the scenes
-- Parser: make a UI to change/assign which LIFT fields to use for pl and imp forms*
-  - This is needed for whatever other secondary forms are used, or for other names than already in AZT
-  - Do you have a X form field already?
-    - If yes, click in its name below
-    - If not, click on "No; make me a X field now"
-  - l could be a pseudonym for whatever secondary form shows nounhood, imp for whatever secondary form shows verbhood
-- Parser: UI ideas
-  - Have a page with two scrolling columns, for noun options and verb options.
-  - For each, list options to select, populated from options built from known prefixes and suffixes for citation and plural or imperative (add and remove as appropriate).
-  - User selects the correct second form, and AZT does all the calculation behind the scenes, including populating lc, pl, and/or imp, modifying/creating lx, and setting the part of speech --then presenting the next word.
-  - Selection would destroy both scrolling frames, maybe the whole window.
-  - AZT also has a "none of these" button under each column, which brings up another window, just type in secondary form.
-  - Don't do this:
-    - What letters don't change between the plural and singular forms? Button for range (1, len(x)) letters missing from front and back, then all combos, right? Scroll this list, as there will be many options. When user selects one, a second frame opens with that root surrounded by prefix and plural boxes, asking the user what other letters are needed to build the plural/imperative form? Also toggle for which form it is we're building.
   - This second page will do the same manipulation of lift file, but also, all this info gets stored in the known affixes file, for use in presenting options to the user for future words.
+- Do ALL parsing behind the scenes
+- Don't do this:
+  - What letters don't change between the plural and singular forms? Button for range (1, len(x)) letters missing from front and back, then all combos, right? Scroll this list, as there will be many options. When user selects one, a second frame opens with that root surrounded by prefix and plural boxes, asking the user what other letters are needed to build the plural/imperative form? Also toggle for which form it is we're building.
 
 ## New settings (for morphology, sensitive to subcategories)
 - Store pairs of affixes from object
@@ -119,33 +75,48 @@
 - find common and uncommon segments of lx/lc/pl/imp
   - on boot
   - on parse
-  - even if we can't pair affixes (if lx is parsed, but only one form)
-    - between lx and pl/imp only
-    - between lx and lc only
-- Make subcategories used in ps profile logic, including all option
-  - Subcategories start hypersplit, get joined later
-- Track nouns v verbs
-- track correspondence between lc affixes and pl/imp affixes  
-  - in the settings
-    - so users can fix
-    - so users can screw them up?
-- Before anything else, if any data has an lc superstring of the lx (and they're not the same),
-- Put the difference in the affix field,
-- Same for second form if there, and also put out error if ps isn't correct for that analysis
-- Parser: Method to derive affix drafts:
-  - form.split(sep=root)
-    - on boot, assuming a good parse?
-  - Assume no reduplication
-  - [0] is pfx, [1] is suffix:
-    - if len()>2, error msg
-    - output this tuple to a dict or list
-    - should expect x:y relationship between lc affixes and second form affixes.
-    - should this be just stored in a list, so elements could be counted and prioritized? (like ps-profile counts)
-- This should be a dictionary keyed by analang-ps
-- Keys lc, imp, and pl each store a list,
-- Use lists so that multiple values could be stored and tried by the parser.
-- No need to key by analang, as this is rebuilt on run
-- Method to add to appropriate list on parse
+- Assume no reduplication
+  - maybe offer root twice in succession, if fails at first?
+- All three forms:
+  - Ideal+: lx is subset of first and second forms
+    - form.split(sep=root) (assuming a good parse)
+  - Inideal1: lx is not subset of first and second forms
+    - can we refigure the lx?
+    - will probably need to leave a note and think about how to handle this
+- Only two forms:
+  - No lc (i.e., just lx and second):
+    - assume lx is pronouncable lc, move over and do 'no lx' below.
+  - No lx (i.e., parsing not already done):
+    - Ideal-: lx missing, but longest common string for 1st-2nd forms is >50% of forms
+      - can we come up with a more sane test for parse sanity?
+      - should we calculate affixes, but also have them stored in settings?
+  - No second form (not collected, one way or another):
+    - parse between lx and lc only
+    - suggest 2nd form possibilities w/o pairings
+    - or we could skip this and/or mark for parsing later
+- Affix storage
+  - By ps (nouns v verbs)
+    - Make subcategories used in ps profile logic, including all option
+      - start hypersplit, get joined later (from ps-profile)
+    - profile not needed, at least at first (maybe V init/final would provide different options than C init/final, but we would need to be careful until we know that was working)
+    - list found tuples of tuples:
+      - each noun combination is (lc, pl)
+      - each verb combination is (lc, imp)
+      - tuple for lc/pl/imp is (prefix, suffix)
+        - [0] is pfx, [1] is suffix:
+          - if len()>2, error msg
+          - output this tuple to a tuple as above to preserve correspondences
+          - should expect x:y relationship between lc affixes and second form affixes (so a simple list or dict wouldn't capture it)
+      - e.g., one noun entry might result in (('li',),('di',))
+      - from this list could derive list *of affix tuples* for
+        - *any* first form [i[0] for i in list]
+        - *any* second form [i[1] for i in list]
+        - all three lists could be compiled with collections.Counter([iterable-or-mapping])
+          - most popular would be .most_common(1)
+      - This means we don't have to track correspondence between lc affixes and pl/imp affixes  
+        - in the settings
+          - so users can fix
+          - so users can screw them up?
 
 ### Parser: access and store affix values in each LIFT sense
 - Each sense will already be marked for ps, read that
@@ -201,18 +172,18 @@
   - At some point we will need a user (who?) to confirm parsing, wherever a certainty threshold isn't reached:
     - a new affix is found
 
-## Parse I
-- copy lc > pl/imp
+## Parse I (should be part of parse UI – one option)
+- *copy* lc > pl/imp
 - this assumes NO obligatory morphology
 - this allows NO check for ps
 
-## Parse II
+## Parse II (Questionable value)
 - select 2 cuts
 - parse lc with gui buttons
 - maybe suggest pl/imp affixes on each?
 
 ## Parse III
-- only works where lc has known affixes
+- only works where lc has *known affixes*
 - GUI still requires "other" button
 - Access stored pairs of affixes
 - method to see which are possibly present in lc
@@ -223,7 +194,7 @@
 ## Papercuts
 - Make `change gloss` task
 - Handle capitalisation well (where users input words with capitals)
-- Should i pull NC from digraphs, and rely on NC=C setting?
+- Should I pull NC from digraphs, and rely on NC=C setting?
 - Look at using "aa' as a digraph, v using VV=V setting do they both give the same v groups? Which one is better in terms of syllable profiles? (They should be the same...)
 - Consider putting AZT repo urls in AZT folder, not language data settings file (unlike the same settings for language data)
 - 'Please wait' has black bars in left and bottom in Windows
@@ -232,6 +203,43 @@
   - Catch up XLP stylesheets to GSRfL
 - Try out different fonts, and font variations, in fonts.py, to see which ones work. See if we can run azt in just those fonts, and not have to switch between charis and andika*
   - http://dmtr.org/ff.php#Font
+
+## Document background preparation to do
+- Look at parts of speech, and decide what are likely good frames
+- Either based on the family, related languages, or on what is known if the language itself.
+- Think through recording needs and equipment, including environment and training required.
+
+## General efficiency issues
+- Remove all build fns, replace with try blocks
+
+## Make lift class more OO
+- Method to return senses, etc as objects, use those internally and elsewhere
+- Find and modify object nodes, rather than getting and putting text
+  - How to manage the question of when you make the empty node?
+    - if logic assumes a node object to write to, no object could break it.
+    - If it doesn't get filled with info, are we just creating lots of empty nodes?
+    - we could maybe have an attribute to mark modified, remove those without?
+      - when would this be? not on all lift writes, as they are frequent...
+- How to superclass XML nodes?
+- Use classes for entry, sense, example, etc
+- Distinguish examples by language form@lang/text
+  - (Location and?) tone form fields should be coded by analang, so multiple languages can store distinguishable data in the same example (is this a good idea?)
+  - Think through whether we want a frame and/or example with a different name for each language... Probably not
+  - *Forms to search* should be lexemes, so we get root C and V positioning
+    - We really should optimize this better, if it is to be run often...
+
+## How much of the formatting object is really necessary?
+- What could be replaced by methods?
+- Methods could ask or set, as with other methods
+- Would methods be more or less efficient?
+
+## What other modules could should be able to be run independently?
+
+## Consider a lift merge function in lift.py,
+- take a three way merge between lift files, maybe with origin.
+- For each guide, check everything not in a sense, for each sense check is intervals, except for identifiers for examples.
+- Wherever something has added to one, add to outcome. Do easy stuff first, then limit to others.
+- The stuff I was looking at today should be done automatically.*
 
 ## Transcriber
 - pause between syllables
