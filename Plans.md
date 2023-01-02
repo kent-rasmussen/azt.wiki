@@ -112,8 +112,8 @@
   - Use new and old values for replacement
     - use replace to take changes from one and put to the other?
     - Keep lx up to date with lc, pl imp
+    - Try string.split in the old form, join with old and new as delimiters, as appropriate (new.join(t.split(sep=old)) works)
 - Do something with stem type field
-
 
 ### Affix collector (do often and cheaply)
 - find common and uncommon segments of lx/lc/pl/imp
@@ -129,84 +129,77 @@
   - in the settings
     - so users can fix
     - so users can screw them up?
+- Before anything else, if any data has an lc superstring of the lx (and they're not the same),
+- Put the difference in the affix field,
+- Same for second form if there, and also put out error if ps isn't correct for that analysis
 - Parser: Method to derive affix drafts:
   - form.split(sep=root)
     - on boot, assuming a good parse?
   - Assume no reduplication
   - [0] is pfx, [1] is suffix:
+    - if len()>2, error msg
     - output this tuple to a dict or list
-  - If Len()>2, error msg
-  - Try string.split in the old form, join with old and new as delimiters, as appropriate (new.join(t.split(sep=old)) works)
+    - should expect x:y relationship between lc affixes and second form affixes.
+    - should this be just stored in a list, so elements could be counted and prioritized? (like ps-profile counts)
+- This should be a dictionary keyed by analang-ps
+- Keys lc, imp, and pl each store a list,
+- Use lists so that multiple values could be stored and tried by the parser.
+- No need to key by analang, as this is rebuilt on run
+- Method to add to appropriate list on parse
 
-### Parser: Fn to parse forms
+### Parser: access and store affix values in each LIFT sense
+- Each sense will already be marked for ps, read that
+- Field[@type='<form name> affixes']/form[@lang=analang]
+- values marked ~~for placement by -x/x-, so the parser could pick it up and use it correctly~~ in tuples (pfx,sfx).
+- Value will be picked up by affixes object
+- Value stored by parser object (via affix object method?)
+
+### Method to draft root
+- Import method first (build confirmed affixes)
+- Known affix method
+  - This should cover use cases where lidata and didata would parse just l/d-, as would start with known affixes, which could be set just once.
+- lcs method last (bc requires user confirmation, will be required for all new affixes)
+  - find largest overlap between two forms (difflib.SequenceMatcher(t,t2).find_longest_match())
+    - This will collect common affix segments to the root
+- Not sure about this
+  - Filter prefixes by form.startswith(afx), suffixes w endswith(afx)
+  - afx can be string or tuple of strings (maybe test that first?)
+  - With two forms, do each, and if any from the one matches one from the other, assume that's your root
+
+### Parser: parse from two forms
 - This will *not* change the data fields. It only populates/changes the analysis in the lx field and the affix fields, so mistakes here should always be recoverable.
-
-### Objectives:
 - Need to parse lx and lc, pl and imp.
-- Populate affix fields
-
-### Procedure (assuming two forms to compare):
-- if lx and (lc or second form), but no affix defns:
-  - Import method first (build confirmed affixes)
-- If no lc, move lx to lc.
-- If no lx:
-  - If second form:
-    - Parse using lc and pl (for nouns, imp for verbs).
-      - Import known affixes method
-      - Known affix method next
-      - lcs method last (bc requires user confirmation, will be required for all new affixes)
+- Populate affix fields (by calling or running before affix collector)
+- if lx (or lc) and second form, but no affix defns:
+  - If no lc, move lx to lc. This assumes lx was data, not analysis
+  - draft root
 
 ### Procedure for one form only:
-- Make list of root hypotheses: form less affixes
-- For each, suggest rh plus other form affixes
-- If -$, remove '-' and build argroot
-- If ^-, remove '-' and build rootarg
-- use afx.strip('-')?
+- load affix collector
+- Make list of root hypotheses: form less affixes for that form (lc or second)
+  - process with with affix tuples correspondences, to put on second form
+  - I don't expect to have second forms where no lc exists, but should probably plan for this to happen eventually
+- For each (assuming list is nonzero)
+  - For each other form (from above)
+    - suggest rh plus other form affixes
+- present "None of the Above Button" >
 - Take user input, and store it.
 
 - lx should be a subset of lc, and maybe pl and imp
 
-### *Parser: object to hold affixes* - Method to build list of affixes for each category (ps dict keyed by each form)
-This should be a dictionary keyed by analang-ps
-Keys lc, imp, and pl each store a list,
-Use lists so that multiple values could be stored and tried by the parser.
-No need to let by analang, as this is rebuilt on run
-Method to add to appropriate list on parse
-
-### *Parser: access and store affix values in each LIFT sense* - Each sense will already be marked for ps, read that
-Field[@type='<form name> affixes']/form [@lang=analang]
-values marked for placement by -x/x-, so the parser could pick it up and use it correctly.
-Value will be picked up by affixes object
-Value stored by parser object (via affix object method?)
-
-### *Parser: import already parsed data* - Before anything else, if any data has an lc superstring of the lx (and they're not the same),
-Put the difference in the affix field,
-Same for second form if there, and also put out error if ps isn't correct for that analysis
-
-### *Parser: Method to subset possible affixes (draft root)* - Filter prefixes by form.startswith(afx), suffixes w endswith(afx)
-afx can be string or tuple of strings (maybe test that first?)
-With two forms, do each, and if any from the one matches one from the other, assume that's your root
-
-### *Parser: check draft analysis against (two) forms* - Not sure this has value
-Iterate over each lc known affix
-  Check if root+affix =lc
-Iterate over each known pl/imp affix
-  Check if root-affix= form
-
-### *Parser: Method to find lcs (draft root):* - Method using two forms
-Find greatest substring of two strings:
-+Test SequenceMatcher(None, string1, string2).find_longest_match (from difflib import SequenceMatcher)
-+Try with other diff algorithm
-+Try answer 13 from https://www.py4u.net/discuss/11777
-
-### *Parser: Method to check lcs hypothesized root* - *Would this ever work, if we try known affixes first*?
-Confirm lcs is root by trying to build forms with known affixes.
-If not:
-  dealing with new affix(es): ask user to confirm parse?
-  segments common to two affixes: this is hard to show without a third form, or at least knowledge of the language family
-  suppletion: this must be resolved manually (skip?)
-At some point we will need a user (who?) to confirm parsing, each time a new affix is found
-Can a substring of that lcs build forms with known affixes?
+### Method to build forms (check draft root against (two) forms)
+- Iterate over each lc known affix
+  - Check if root+affix =lc
+- Iterate over each known pl/imp affix
+  - Check if root-affix= form
+- If drafted root bulids lc&2nd with known affixes, 100% certainty
+- evaluate and act on lesser certainty
+  - new affixes
+  - segments common to two affixes: this is hard to show without a third form, or at least knowledge of the language family
+    - this should already be dealt with?
+  - suppletive root
+  - At some point we will need a user (who?) to confirm parsing, wherever a certainty threshold isn't reached:
+    - a new affix is found
 
 ## Parse I
 - copy lc > pl/imp
