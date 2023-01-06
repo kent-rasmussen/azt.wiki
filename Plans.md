@@ -72,17 +72,23 @@
 - Do something with stem type field
 
 ### Affix collector (do often and cheaply)
-- find common and uncommon segments of lx/lc/pl/imp
-  - on boot
-  - on parse
-- Assume no reduplication
-  - maybe offer root twice in succession, if fails at first?
-- All three forms:
-  - Ideal+: lx is subset of first and second forms
-    - form.split(sep=root) (assuming a good parse)
-  - Inideal1: lx is not subset of first and second forms
-    - can we refigure the lx?
-    - will probably need to leave a note and think about how to handle this
+- [x] find common and uncommon segments of lx/lc/pl/imp
+  - [x] on boot
+  - [x] on parse
+- [x] Assume no reduplication
+  - [ ] maybe offer root twice in succession, if fails at first?
+- [x] collect affixes only from best data:
+  - Ideal (level 4): lx is subset of first and second forms
+    - form.split(sep=root) (assuming a good parse) gives known affixes for each
+    - known affixes are already paired for that (correct) ps
+  - set parser auto level above the default 4 to parse these manually (e.g., if all the information is complete and consistent, but nonetheless incorrect).
+
+### Parser (different method of same class as above)
+  - [x] Ideal-1: but missing or other ps
+  - [x] Ideal-2: unpaired known affixes
+  - [x] Ideal-3: only one known affix
+  - [x] ideal-4: no known affixes, or no lcs (including missing second form to compare)
+    - [x] Don't do anything with this, except by explicit user request, rather, suggest possibly correct forms for the user to pick from.
 - Only two forms:
   - No lc (i.e., just lx and second):
     - assume lx is pronouncable lc, move over and do 'no lx' below.
@@ -94,8 +100,9 @@
     - parse between lx and lc only
     - suggest 2nd form possibilities w/o pairings
     - or we could skip this and/or mark for parsing later
-- Affix storage
-  - By ps (nouns v verbs)
+
+### Affix storage catalog
+  - [x] By ps (nouns v verbs)
     - Make subcategories used in ps profile logic, including all option
       - start hypersplit, get joined later (from ps-profile)
     - profile not needed, at least at first (maybe V init/final would provide different options than C init/final, but we would need to be careful until we know that was working)
@@ -193,6 +200,7 @@
 
 ## Papercuts
 - Make `change gloss` task
+- make `join/rename ps` task
 - Handle capitalisation well (where users input words with capitals)
 - Should I pull NC from digraphs, and rely on NC=C setting?
 - Look at using "aa' as a digraph, v using VV=V setting do they both give the same v groups? Which one is better in terms of syllable profiles? (They should be the same...)
