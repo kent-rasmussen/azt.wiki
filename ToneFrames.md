@@ -1,7 +1,7 @@
 # Tone Frames in [A-Z+T]
 
 ## Tone Frame Design
-In order to sort tone data in [A-Z+T], you have to have tone frames defined. There is a tool in [A-Z+T] to help you **define** your tone frames, but help **designing** your tone frames is beyond the scope of [A-Z+T]. How to design good tone frames is covered in a field methods course in some graduate linguistics programs, and you have find further help in Keith Snider's Tone Analysis for Field Linguists (2018). I have also made [these videos](Designing-Tone-Frames) that show good frames. If this is not enough for you, you should get help from a linguist that can do this with you. It involves syntactic analysis for each of the grammatical categories that you will study.
+In order to sort tone data in [A-Z+T], you have to have tone frames defined. There is a tool in [A-Z+T] to help you **define** your tone frames, but help **designing** your tone frames is beyond the scope of [A-Z+T] (though see [Develop draft tone frames](#develop-draft-tone-frames) below for some ideas). How to design good tone frames is covered in a field methods course in some graduate linguistics programs, and you have find further help in Keith Snider's Tone Analysis for Field Linguists (2018). I have also made [these videos](Designing-Tone-Frames) that show good frames. If this is not enough for you, you should get help from a linguist that can do this with you. It involves syntactic analysis for each of the grammatical categories that you will study.
 
 If you must work in the absence of someone to help you design your tone frames, you can always define a frame and use it, and see what you get. If you do this, please understand that you may be doing more work than you need to —though this may be preferable to having to wait for a trained linguist to get started (see my further recommendations [below](#recommended-field-work-process)).
 
@@ -35,11 +35,20 @@ If you absolutely regret a tone frame you have set up, all your frames are store
 - See [Tone Frame Design](#tone-frame-design) above for a description of this task.
 - Work with one speaker, as this can be a lot of work, and doesn't typically require group discussion.
 - You want at least four frames, such that
-  - Each frame gives a different tonal melody than the other frames:
-    - High tone immediately before the word
-    - High tone immediately after the word
-    - Low tone immediately before the word
-    - Low tone immediately after the word
+  - Each frame gives a different tonal melody than the other frames (choose 1, 2, or 3):
+    - 1. just one tone before or after each word:
+      - High tone immediately before the word (H__)
+      - High tone immediately after the word (__H)
+      - Low tone immediately before the word (L__)
+      - Low tone immediately after the word (__L)
+    - 2. just one tone on each side of each word:
+      - (L__L): Low tone immediately before the word, Low tone immediately after the word
+      - (H__L): High tone immediately before the word, Low tone immediately after the word
+      - (H__H): High tone immediately before the word, High tone immediately after the word
+      - (L__H): Low tone immediately before the word, High tone immediately after the word
+    - 3. Same as two, but some extra content outside the tones immediately before/after the word.
+    - Be careful of frames that look different, but give the same results:
+      - In a noun-noun construction, a preceding/following H noun v L noun would NOT give tonally distinct frames if there is any tone separating them (e.g. genitive marker), whether that tone is H or L, as it would be the same tone for H or L nouns. If that genitive marker varies, e.g., agrees with a head noun class, then the situation is more complex, making it more important to control for noun classes and their effects in your frames
   - Each frame can be used with almost all words in the class for which they were designed (i.e., noun or verb).
 - This may take several hours, or longer.
 - If you don't already understand what this entails, you will need help from a linguist near you.
