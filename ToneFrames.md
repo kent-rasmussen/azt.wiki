@@ -47,6 +47,9 @@ If you absolutely regret a tone frame you have set up, all your frames are store
       - (H__H): High tone immediately before the word, High tone immediately after the word
       - (L__H): Low tone immediately before the word, High tone immediately after the word
     - 3. Same as two, but some extra content outside the tones immediately before/after the word.
+    - Syntax can have unexpected impacts on tone, so it is best to keep the morphosyntactic complexity of these frames
+      - the same across all frames
+      - as minimal as possible
     - Be careful of frames that look different, but give the same results:
       - In a noun-noun construction, a preceding/following H noun v L noun would NOT give tonally distinct frames if there is any tone separating them (e.g. genitive marker), whether that tone is H or L, as it would be the same tone for H or L nouns. If that genitive marker varies, e.g., agrees with a head noun class, then the situation is more complex, making it more important to control for noun classes and their effects in your frames
   - Each frame can be used with almost all words in the class for which they were designed (i.e., noun or verb).
