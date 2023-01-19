@@ -16,7 +16,7 @@ If you do this three times (e.g., for tone frames called 'isolation', 'plural', 
 
 You may have more or fewer sort groups in one tone frame than in another; that is OK. We expect some contexts to neutralize an underlying tone contrast; this is one reason we sort in multiple frames.
 
-It is critical to understand that the groups from sorting in one tone frame have no relationship to the groups from sorting in another frame; it is coincidental if they are named with the same letter. These names are just there at this point to distinguish one group from another —*within a data slice and tone frame*.
+It is critical to understand that the groups from sorting in one tone frame have no relationship to the groups from sorting in another frame; it is coincidental if they are named with the same letter. These names are just there at this point to distinguish one group from another —*within a data slice and tone frame*. You will ultimately want to give meaningful [transcriptions](Transcription-page-with-comparison-of-tone-groups) of the surface groups, but that won't change the basic logic described on this page.
 
 To draft underlying tone groups (which should be relevant *across tone frames*), [A-Z+T] looks through each word in the slice, and collects sort values for each frame. It then group words according to this collection of surface sort values. This results in a grouping of words which have *the same sort values across frames*.
 

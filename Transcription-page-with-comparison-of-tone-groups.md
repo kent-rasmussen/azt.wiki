@@ -12,4 +12,4 @@ This frame is white bounded to set it off from the other block of playable butto
 
 Armed with this comparison, the linguist can how more confidently mark the two groups as transcribed the same, as before, or else notice a difference that should contribute to a difference in their transcriptions.
 
-In case it isn't obvious, this is not a two way street. The group you're editing (with buttons on the left) are the ones being named by the field. If you decide that you want to change the *other* group, you need to finish with this one (however you like), then change the next one when you are editing it (by cycling through them, or by exiting and selecting that group, and opening this window again).
+In case it isn't obvious, this is not a two way street. The group you're editing (with buttons on the left) are the ones being named by the field. If you decide that you want to change the *other* group, you need to click the `Switch Groups` button to edit the comparison group.
