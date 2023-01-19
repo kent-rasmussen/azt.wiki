@@ -7,6 +7,7 @@
 - Not die from beginning if git user info isn't specified
 - New project needs to have git init, or else not die
 - Git ignore *must* be complète before first commit, it will take in unwanted files!
+- keep taskchooser from showing up on reports
 
 ## UI issues
 - Parse page needs to ask about nouns and verbs at the same time
