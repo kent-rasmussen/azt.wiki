@@ -24,9 +24,9 @@ The surface sort groups in the above image might correlate like this:
 
 ![AZT UF Correlation](images/AZT%20Process%20Flow%20Chart_toneUFcorrelation.png)
 
-Because a draft UF group is defined by the set of surface sort values across frames, you will have at least as many draft UF groups as your largest number of sort groups in a frame. You may well have more.
+Because a draft UF group is defined by the set of surface sort values across frames, you will have at least as many draft UF groups as your largest number of sort groups in one frame. You may well have more.
 
-It is also important to understand that this process automates a good deal of the legwork done by a linguist, but cannot replace the judgment of a human analyst. These groups are split by *any* difference, even ones that you might decide are unimportant. There is a `Join UF groups` task to help you make more appropriate groupings, but these groups are ultimately the responsability of the analyst(s).
+It is also important to understand that this process *automates* a good deal of the legwork done by a linguist, but cannot replace *the judgment of a human analyst*. These groups are split by *any* difference, even ones that you might decide are unimportant. There is a `Join UF groups` task to help you make more appropriate groupings, but these groups are ultimately the responsability of the analyst(s).
 
 [A-Z+T]:  https://github.com/kent-rasmussen/azt
 [WeSay]:  https://software.sil.org/wesay/
