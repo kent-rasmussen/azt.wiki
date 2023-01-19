@@ -1,4 +1,4 @@
-I hope there will be a video some day to show the transcription process (I've drafted one [here](videos/Transcription.mp4)), but here are a couple images of the window with a new set of buttons I made today. This is what the buttons (white bounded, in the lower right) look like when the page loads:
+I hope there will be a video some day to show the transcription process (I drafted one [here](videos/Transcription.mp4), some time ago, before `Transcription` became its own task), but here are a couple images of the window with a new set of buttons I made today. This is what the buttons (white bounded, in the lower right) look like when the page loads:
 
 ![window on load](images/Transcription.png)
 
