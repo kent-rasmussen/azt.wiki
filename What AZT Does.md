@@ -27,7 +27,7 @@
 ## AZT will not
 - Confirm that your lift database is consistent in spelling, apart from the specific checks run by users.
 - Confirm that *any* field is correctly marked for language.
-- Confirm that senses are correctly marked for grammatical category.
+- Confirm that senses are correctly marked for grammatical category (except through parsing second forms).
 - Make frames for you, nor help you decide what makes a good tone frame
 - Decide for you which draft underlying form groups should be joined
 - Hypothesize underlying forms for any morpheme, nor test your hypotheses.
