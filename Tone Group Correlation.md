@@ -1,4 +1,4 @@
-# Tone Group Correlation
+# Tone Group Correlation (getting from surface to underlying groups)
 
 This page describes one step in the overall [process overview](Process-Overview) for [A-Z+T] work. But this important step can be difficult to understand, so I'll try to lay out what is going on here, for those interested.
 
