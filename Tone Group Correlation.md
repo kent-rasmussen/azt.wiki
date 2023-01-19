@@ -1,6 +1,6 @@
 # Tone Group Correlation
 
-This page describes one step in the overall [process overview](Process-Overview) for [A-Z+T] work.
+This page describes one step in the overall [process overview](Process-Overview) for [A-Z+T] work. But this important step can be difficult to understand, so I'll try to lay out what is going on here, for those interested.
 
 After [A-Z+T] divides your data into slices (all words with the same lexical category and syllable profile),
 
@@ -12,4 +12,4 @@ You have a set of **surface sort groups**, which are valid for *a given tone fra
 
 
 
-(images/AZT%20Process%20Flow%20Chart_toneUFcorrelation.png)
+![AZT UF Correlation](images/AZT%20Process%20Flow%20Chart_toneUFcorrelation.png)
