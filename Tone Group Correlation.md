@@ -16,7 +16,7 @@ If you do this three times (e.g., for tone frames called 'isolation', 'plural', 
 
 You may have more or fewer sort groups in one tone frame than in another; that is OK. We expect some contexts to neutralize an underlying tone contrast; this is one reason we sort in multiple frames.
 
-It is critical to understand that the groups from sorting in one tone frame have no relationship to the groups from sorting in another frame; it is coincidental if they are named with the same letter. These names are just there at this point to distinguish one group from another —*within a data slice and tone frame*. You will ultimately want to give meaningful [transcriptions](Transcription-page-with-comparison-of-tone-groups) of the surface groups, but that won't change the basic logic described on this page.
+It is critical to understand that the groups from sorting in one tone frame have no relationship to the groups from sorting in another frame; it is coincidental if they are named with the same letter. These names are just there at this point to distinguish one group from another —*within a data slice and tone frame*. You will ultimately want to give meaningful [transcriptions](Transcription-page-with-comparison-of-tone-groups) of these surface groups, but that won't change the basic logic described on this page.
 
 To draft underlying tone groups (which should be relevant *across tone frames*), [A-Z+T] looks through each word in the slice, and collects sort values for each frame. It then group words according to this collection of surface sort values. This results in a grouping of words which have *the same sort values across frames*.
 
@@ -24,4 +24,12 @@ The surface sort groups in the above image might correlate like this:
 
 ![AZT UF Correlation](images/AZT%20Process%20Flow%20Chart_toneUFcorrelation.png)
 
-Because draft UF group is defined by the set of surface sort values across frames, you will have at least as many draft UF groups as your largest number of sort groups in a frame. You may well have more.
+Because a draft UF group is defined by the set of surface sort values across frames, you will have at least as many draft UF groups as your largest number of sort groups in a frame. You may well have more.
+
+It is also important to understand that this process automates a good deal of the legwork done by a linguist, but cannot replace the judgment of a human analyst. These groups are split by *any* difference, even ones that you might decide are unimportant. There is a `Join UF groups` task to help you make more appropriate groupings, but these groups are ultimately the responsability of the analyst(s).
+
+[A-Z+T]:  https://github.com/kent-rasmussen/azt
+[WeSay]:  https://software.sil.org/wesay/
+[FLEx]: https://software.sil.org/fieldworks/
+[LIFT]: https://code.google.com/archive/p/lift-standard/
+[CAWL]: http://www.comparalex.org/resources/SIL%20Comparative%20African%20Word%20List.pdf

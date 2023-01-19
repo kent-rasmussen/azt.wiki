@@ -13,3 +13,10 @@ This frame is white bounded to set it off from the other block of playable butto
 Armed with this comparison, the linguist can how more confidently mark the two groups as transcribed the same, as before, or else notice a difference that should contribute to a difference in their transcriptions.
 
 In case it isn't obvious, this is not a two way street. The group you're editing (with buttons on the left) are the ones being named by the field. If you decide that you want to change the *other* group, you need to click the `Switch Groups` button to edit the comparison group.
+
+
+[A-Z+T]:  https://github.com/kent-rasmussen/azt
+[WeSay]:  https://software.sil.org/wesay/
+[FLEx]: https://software.sil.org/fieldworks/
+[LIFT]: https://code.google.com/archive/p/lift-standard/
+[CAWL]: http://www.comparalex.org/resources/SIL%20Comparative%20African%20Word%20List.pdf
