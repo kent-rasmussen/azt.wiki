@@ -27,6 +27,7 @@ If you want any of these workshops in your home area, please consider inviting a
 - Install A→Z+T, and familiarize the team with the overall project, the A→Z+T interface, and the word collection task.
 - Decide on citation forms for nouns and verbs.
 - Get the team started on the Word Collection task.
+  - Better: Add and Parse Words (This will be available with version 1.0)
 - Get the team started on the Record Words task.
 
 ### Follow-up Action Items
