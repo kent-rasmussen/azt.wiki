@@ -22,19 +22,22 @@ If you want any of these workshops in your home area, please consider inviting a
   - sending your data to your consultant.
 
 ## Word Collection
+### Prerequisites
+- [General workshop prerequisites](#Prerequisites)
 
 ### Goals
 - Install A→Z+T, and familiarize the team with the overall project, the A→Z+T interface, and the word collection task.
 - Decide on citation forms for nouns and verbs.
-- Get the team started on the Word Collection task.
+- Get the team started on the Add Words task.
   - Better: Add and Parse Words (This will be available with version 1.0)
 - Get the team started on the Record Words task.
 
 ### Follow-up Action Items
 - Finish collecting the Comparative African wordlist
+  - with parsing (This will be available with version 1.0)
 - Finish recording the Comparative African wordlist
 - Send your database to your consultant.
-## Parse Words (This will be available with version 1.0)
+<!-- ## Parse Words (This will be available with version 1.0)
 ### Goals
 - Install A→Z+T, and familiarize the team with the overall project, the A→Z+T interface, and the word collection task.
 - Decide on citation forms for nouns and verbs.
@@ -44,7 +47,7 @@ If you want any of these workshops in your home area, please consider inviting a
 ### Follow-up Action Items
 - Finish collecting the Comparative African wordlist
 - Finish recording the Comparative African wordlist
-- Send your database to your consultant.
+- Send your database to your consultant. -->
 
 ## Vowels
 ### Prerequisites
