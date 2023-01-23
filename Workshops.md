@@ -20,13 +20,14 @@ If you want any of these workshops in your home area, please consider inviting a
 - Buy at least one flash drive dedicated to
   - backing up your data, and
   - sending your data to your consultant.
+- **For each Worshop**: Finish `Follow-up Action Items` from previous workshops (Please **ask for help** if you are having trouble with this!!)
 
 ## Word Collection
 ### Prerequisites
 - [General workshop prerequisites](#Prerequisites)
 
 ### Goals
-- Install A→Z+T, and familiarize the team with the overall project, the A→Z+T interface, and the word collection task.
+- Install A→Z+T, and familiarize the team with the overall project, the A→Z+T interface, and the Add Words and Record Words tasks.
 - Decide on citation forms for nouns and verbs.
 - Get the team started on the Add Words task.
   - Better: Add and Parse Words (This will be available with version 1.0)
@@ -52,9 +53,10 @@ If you want any of these workshops in your home area, please consider inviting a
 ## Vowels
 ### Prerequisites
 - [General workshop prerequisites](#Prerequisites)
-- Completed action items from previous workshops
+<!-- - Completed action items from previous workshops -->
 
 ### Goals
+- Familiarize the team with the Sort Vowels task
 - Work through the sorting of Vowels in at least one syllable profile for nouns and verbs
 
 ### Follow-up Action Items
@@ -66,9 +68,10 @@ If you want any of these workshops in your home area, please consider inviting a
 
 ### Prerequisites
 - [General workshop prerequisites](#Prerequisites)
-- Completed action items from previous workshops
+<!-- - Completed action items from previous workshops -->
 
 ### Goals
+- Familiarize the team with the Sort Consonants task
 - Work through the sorting of consonants in at least one syllable profile for nouns and verbs
 
 ### Follow-up Action Items
@@ -79,12 +82,16 @@ If you want any of these workshops in your home area, please consider inviting a
 
 ### Prerequisites
 - [General workshop prerequisites](#Prerequisites)
-- Completed action items from previous workshops
+<!-- - Completed action items from previous workshops -->
 
 ### Goals
-- Discuss possible tone frames for nouns, and set them up for testing
+- Discuss possible [tone frames](ToneFrames.md) for nouns, and
+- Define noun tone frames
+- Familiarize the team with the Sort Tone task
 - Test frames on the whole process of sorting, on a small profile (~25 words)
+- Familiarize the team with the Record Tone task
 - Record these words in all framed contexts
+- Sort through largest noun profile in 1-2 frames
 
 ### Follow-up Action Items
 - Sort the three largest syllable profiles for nouns in all frames
@@ -95,13 +102,15 @@ If you want any of these workshops in your home area, please consider inviting a
 
 ### Prerequisites
 - [General workshop prerequisites](#Prerequisites)
-- Completed action items from previous workshops
-- N.B.: in some contexts, it may make sense to do this workshop before Nouns.
+<!-- - Completed action items from previous workshops -->
+- N.B.: in some contexts, it may make sense to do this workshop before Nouns, in which case it should also include the `Familiarize` goals above.
 
 ### Goals
-- Discuss possible tone frames for verbs, and set them up for testing
+- Discuss possible [tone frames](ToneFrames.md) for verbs
+- Define verb tone frames
 - Test frames on the whole process of sorting, on a small profile (~25 words)
 - Record these words in all framed contexts
+- Sort through largest verb profile in 1-2 frames
 
 ### Follow-up Action Items
 - Sort the three largest syllable profiles for verbs in all frames
