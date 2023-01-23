@@ -21,9 +21,85 @@ If you want any of these workshops in your home area, please consider inviting a
   - backing up your data, and
   - sending your data to your consultant.
 
-## [Word Collection](ws/WORD_COLLECTION.md)
-## [Parse Words](ws/PARSE_WORDS.md) (This will be available with version 1.0)
-## [Vowels](ws/VOWELS.md)
-## [Consonants](ws/CONSONANTS.md)
-## [Sorting Nouns for Tone](ws/NOUN_ROOT_TONE.md)
-## [Sorting Verbs for Tone](ws/VERB_ROOT_TONE.md)
+## Word Collection
+
+### Goals
+- Install A→Z+T, and familiarize the team with the overall project, the A→Z+T interface, and the word collection task.
+- Decide on citation forms for nouns and verbs.
+- Get the team started on the Word Collection task.
+- Get the team started on the Record Words task.
+
+### Follow-up Action Items
+- Finish collecting the Comparative African wordlist
+- Finish recording the Comparative African wordlist
+- Send your database to your consultant.
+## Parse Words (This will be available with version 1.0)
+### Goals
+- Install A→Z+T, and familiarize the team with the overall project, the A→Z+T interface, and the word collection task.
+- Decide on citation forms for nouns and verbs.
+- Get the team started on the Word Collection task.
+- Get the team started on the Record Words task.
+
+### Follow-up Action Items
+- Finish collecting the Comparative African wordlist
+- Finish recording the Comparative African wordlist
+- Send your database to your consultant.
+
+## Vowels
+### Prerequisites
+- [General workshop prerequisites](#Prerequisites)
+- Completed action items from previous workshops
+
+### Goals
+- Work through the sorting of Vowels in at least one syllable profile for nouns and verbs
+
+### Follow-up Action Items
+- Work through the sorting of Vowels in at least the three most populous syllable profiles for nouns and verbs.
+- Prepare to discuss orthographic options if you have more than five vowels.
+- Send your database to your consultant.
+
+## Consonants
+
+### Prerequisites
+- [General workshop prerequisites](#Prerequisites)
+- Completed action items from previous workshops
+
+### Goals
+- Work through the sorting of consonants in at least one syllable profile for nouns and verbs
+
+### Follow-up Action Items
+- Work through the sorting of Consonants in at least the three most populous syllable profiles for nouns and verbs
+- Send your database to your consultant.
+
+## Tone in Noun Roots
+
+### Prerequisites
+- [General workshop prerequisites](#Prerequisites)
+- Completed action items from previous workshops
+
+### Goals
+- Discuss possible tone frames for nouns, and set them up for testing
+- Test frames on the whole process of sorting, on a small profile (~25 words)
+- Record these words in all framed contexts
+
+### Follow-up Action Items
+- Sort the three largest syllable profiles for nouns in all frames
+- Record all these words in all framed contexts
+- Send your database to your consultant
+
+## Tone in Verb Roots
+
+### Prerequisites
+- [General workshop prerequisites](#Prerequisites)
+- Completed action items from previous workshops
+- N.B.: in some contexts, it may make sense to do this workshop before Nouns.
+
+### Goals
+- Discuss possible tone frames for verbs, and set them up for testing
+- Test frames on the whole process of sorting, on a small profile (~25 words)
+- Record these words in all framed contexts
+
+### Follow-up Action Items
+- Sort the three largest syllable profiles for verbs in all frames
+- Record all these words in all framed contexts
+- Send your database to your consultant
