@@ -219,7 +219,7 @@
 - Look at using "aa' as a digraph, v using VV=V setting do they both give the same v groups? Which one is better in terms of syllable profiles? (They should be the same...)
 - Consider putting AZT repo urls in AZT folder, not language data settings file (unlike the same settings for language data)
 - 'Please wait' has black bars in left and bottom in Windows
-- Sollicit languages (from users or the general populus) that need other scripts
+- Solicit languages (from users or the general populus) that need other scripts
 - Incorporate GSRfL stylesheets to AZT
   - Catch up XLP stylesheets to GSRfL
 - Try out different fonts, and font variations, in fonts.py, to see which ones work. See if we can run azt in just those fonts, and not have to switch between charis and andika*
