@@ -1,8 +1,8 @@
 # What [A-Z+T] will and won't do for you
 
 ## Prerequisites
-  - a lexicon
-  - a set of frames for a part of speech (each one defining a specific syntactic context),
+  - a lexicon ([A-Z+T] can help you start this, if you don't already have one)
+  - a set of [frames](ToneFrames) for a part of speech (each one defining a specific syntactic context),
 ## [A-Z+T] will Help users to Collect data
 ### sorting data
 - [A-Z+T] will help users
