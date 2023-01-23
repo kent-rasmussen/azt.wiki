@@ -8,6 +8,7 @@
 - [ ] New project needs to have git init, or else not die
 - [ ] Git ignore *must* be complete before first commit, it will take in unwanted files!
 - [x] keep taskchooser from showing up on reports
+- [ ] test sound function thoroughly
 
 ## UI issues
 - [x] Parse page needs to ask about nouns and verbs at the same time
