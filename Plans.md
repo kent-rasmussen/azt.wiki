@@ -3,29 +3,31 @@
 # A-Z+T 1.0 release stoppers (parsing)
 
 ## Papercuts
-- Read and write lift/header attributes creator, date?
-- Not die from beginning if git user info isn't specified
-- New project needs to have git init, or else not die
-- Git ignore *must* be complète before first commit, it will take in unwanted files!
-- keep taskchooser from showing up on reports
+- [ ] Read and write lift/header attributes creator, date?
+- [ ] Not die from beginning if git user info isn't specified
+- [ ] New project needs to have git init, or else not die
+- [ ] Git ignore *must* be complete before first commit, it will take in unwanted files!
+- [x] keep taskchooser from showing up on reports
 
 ## UI issues
-- Parse page needs to ask about nouns and verbs at the same time
-  - Have a page with two scrolling columns, for noun options and verb options.
-    - For each, list options to select, populated from options built from known prefixes and suffixes for citation and plural or imperative (add and remove as appropriate).
-  - be ready for a word that fits both (2 senses w zero derivation)
-  - pl could be a pseudonym for whatever secondary form shows nounhood, imp for whatever secondary form shows verbhood
-    - should document this usefully somehow
-- offer list of options to select
-  - User selects the correct second form, and AZT does all the calculation behind the scenes, including populating lc, pl, and/or imp, modifying/creating lx, and setting the part of speech --then presenting the next word.
-- Will need to have an "other" button.
-  - AZT also has a "none of these" button under each column, which brings up another window, just type in secondary form.
-  - activates automatically if nothing parses off of citation form
-  - gives a fill in option for second form (and ps?)
-  - will need a repair strategy if a bad morpheme set gets saved, or a bad ps
-    - maybe load each time, so values not present get lost (once fixed)
-  - This second page will do the same manipulation of lift file, but also, all this info gets stored in the known affixes file, for use in presenting options to the user for future words.
-- Do ALL parsing behind the scenes
+- [x] Parse page needs to ask about nouns and verbs at the same time
+  - [x] Have a page with two scrolling columns, for noun options and verb options.
+    - [x] For each, list options to select, populated from options built from known prefixes and suffixes for citation and plural or imperative (add and remove as appropriate).
+  - [ ] be ready for a word that fits both (2 senses w zero derivation)
+  - [x] pl could be a pseudonym for whatever secondary form shows nounhood, imp for whatever secondary form shows verbhood
+    - [ ] should document this usefully somehow
+- [x] offer list of options to select
+  - [x] User selects the correct second form, and AZT does all the calculation behind the scenes, including populating lc, pl, and/or imp, modifying/creating lx, and setting the part of speech --then presenting the next word.
+- [x] Will need to have an "other" button.
+  - [x] AZT also has a "none of these" button under each column, which brings up another window, just type in secondary form.
+  - [ ] NO:activates automatically if nothing parses off of citation form
+  - [x] gives a fill in option for second form (and ps?)
+  - [ ] will need a repair strategy if a bad morpheme set gets saved, or a bad ps
+    - [x] maybe load each time, so values not present get lost (once fixed)
+    - [x] fn to rebuild affix database (no UI for this yet)
+  - [x] This second page will do the same manipulation of lift file, but also, all this info gets stored in the known affixes file, for use in presenting options to the user for future words.
+- [x] Do ALL parsing behind the scenes
+- [x] If parsing after giving second form, don't offer selection of second form
 - Don't do this:
   - What letters don't change between the plural and singular forms? Button for range (1, len(x)) letters missing from front and back, then all combos, right? Scroll this list, as there will be many options. When user selects one, a second frame opens with that root surrounded by prefix and plural boxes, asking the user what other letters are needed to build the plural/imperative form? Also toggle for which form it is we're building.
 
@@ -42,15 +44,15 @@
   - [x] SortT (lc)
     - [x] RecordT (lc)
     - [x] TranscribeT (lc)
-- [ ] Parsing functions
-  - [ ] Either of
-    - [ ] ParseB (if clickable second form)
-    - [ ] Collect 2nd forms (pl/imp)
-      - [ ] ParseA (on the basis of typed second form)
-  - [ ] produces these outputs:
-    - [ ] output: lx analysis
-    - [ ] output: second form (clicked or typed)
-    - [ ] output: part of speech
+- [x] Parsing functions
+  - [x] Either of
+    - [x] ParseB (if clickable second form)
+    - [x] Collect 2nd forms (pl/imp)
+      - [x] ParseA (on the basis of typed second form)
+  - [x] produces these outputs:
+    - [x] output: lx analysis
+    - [x] output: second form (clicked or typed)
+    - [x] output: part of speech
   - [ ] allows these functions:
     - [ ] Record second forms
     - [ ] Syllable Profile Analysis (lx/pl/imp)
@@ -63,14 +65,14 @@
 
 ## Parsing objects/classes
 ### Sort&Segments
-- Parsing needs to happen before CV sorting, but the the forms need to be kept in sync during sorting, or else the parsing will need to be redone
-  - CV parse: replace s in multiple forms - Use rx.split() re.sub, etc
-  - CV: Look at string replacement methods, see if any work for number of occurrences
-  - Use new and old values for replacement
-    - use replace to take changes from one and put to the other?
-    - Keep lx up to date with lc, pl imp
-    - Try string.split in the old form, join with old and new as delimiters, as appropriate (new.join(t.split(sep=old)) works)
-- Do something with stem type field
+- [ ] Parsing needs to happen before CV sorting, but the the forms need to be kept in sync during sorting, or else the parsing will need to be redone
+  - [ ] CV parse: replace s in multiple forms - Use rx.split() re.sub, etc
+  - [ ] CV: Look at string replacement methods, see if any work for number of occurrences
+  - [ ] Use new and old values for replacement
+    - [ ] use replace to take changes from one and put to the other?
+    - [ ] Keep lx up to date with lc, pl imp
+    - [ ] Try string.split in the old form, join with old and new as delimiters, as appropriate (new.join(t.split(sep=old)) works)
+- [ ] Do something with stem type field
 
 ### Affix collector (do often and cheaply)
 - [x] find common and uncommon segments of lx/lc/pl/imp
@@ -79,10 +81,10 @@
 - [x] Assume no reduplication
   - [ ] maybe offer root twice in succession, if fails at first?
 - [x] collect affixes only from best data:
-  - Ideal (level 4): lx is subset of first and second forms
-    - form.split(sep=root) (assuming a good parse) gives known affixes for each
-    - known affixes are already paired for that (correct) ps
-  - set parser auto level above the default 4 to parse these manually (e.g., if all the information is complete and consistent, but nonetheless incorrect).
+  - [x] Ideal (level 4): lx is subset of first and second forms
+    - [x] form.split(sep=root) (assuming a good parse) gives known affixes for each
+    - [x] known affixes are already paired for that (correct) ps
+  - [x] set parser auto level above the default 4 to parse these manually (e.g., if all the information is complete and consistent, but nonetheless incorrect).
 
 ### Parser (different method of same class as above)
   - [x] Ideal-1: but missing or other ps
@@ -90,119 +92,129 @@
   - [x] Ideal-3: only one known affix
   - [x] ideal-4: no known affixes, or no lcs (including missing second form to compare)
     - [x] Don't do anything with this, except by explicit user request, rather, suggest possibly correct forms for the user to pick from.
-- Only two forms:
-  - No lc (i.e., just lx and second):
-    - assume lx is pronouncable lc, move over and do 'no lx' below.
-  - No lx (i.e., parsing not already done):
-    - Ideal-: lx missing, but longest common string for 1st-2nd forms is >50% of forms
-      - can we come up with a more sane test for parse sanity?
-      - should we calculate affixes, but also have them stored in settings?
-  - No second form (not collected, one way or another):
-    - parse between lx and lc only
-    - suggest 2nd form possibilities w/o pairings
-    - or we could skip this and/or mark for parsing later
+- [x] Only two forms:
+  - [x] No lc (i.e., just lx and second):
+    - [x] assume lx is pronouncable lc, move over and do 'no lx' below.
+  - [x] No lx (i.e., parsing not already done):
+    - [x] Ideal-: lx missing, but longest common string for 1st-2nd forms
+      - [ ] is >50% of forms
+      - [ ] can we come up with a more sane test for parse sanity?
+      - [x] should we calculate affixes, but also have them stored in settings?
+  - [x] No second form (not collected, one way or another):
+    - [x] parse between lx and lc only
+    - [x] suggest 2nd form possibilities w/o pairings
+    - [x] or we could skip this
+      - [ ] and/or mark for parsing later
 
 ### Affix storage catalog
   - [x] By ps (nouns v verbs)
     - Make subcategories used in ps profile logic, including all option
       - start hypersplit, get joined later (from ps-profile)
     - profile not needed, at least at first (maybe V init/final would provide different options than C init/final, but we would need to be careful until we know that was working)
-    - list found tuples of tuples:
-      - each noun combination is (lc, pl)
-      - each verb combination is (lc, imp)
-      - tuple for lc/pl/imp is (prefix, suffix)
-        - [0] is pfx, [1] is suffix:
-          - if len()>2, error msg
-          - output this tuple to a tuple as above to preserve correspondences
-          - should expect x:y relationship between lc affixes and second form affixes (so a simple list or dict wouldn't capture it)
-      - e.g., one noun entry might result in (('li',),('di',))
-      - from this list could derive list *of affix tuples* for
-        - *any* first form [i[0] for i in list]
-        - *any* second form [i[1] for i in list]
-        - all three lists could be compiled with collections.Counter([iterable-or-mapping])
-          - most popular would be .most_common(1)
-      - This means we don't have to track correspondence between lc affixes and pl/imp affixes  
-        - in the settings
-          - so users can fix
-          - so users can screw them up?
+    - [x] list found tuples of tuples:
+      - [x] each noun combination is (lc, pl)
+      - [x] each verb combination is (lc, imp)
+      - [x] tuple for lc/pl/imp is (prefix, suffix)
+        - [x] [0] is pfx, [1] is suffix:
+          - [ ] if len()>2, error msg
+          - [x] output this tuple to a tuple as above to preserve correspondences
+          - [x] should expect x:y relationship between lc affixes and second form affixes (so a simple list or dict wouldn't capture it)
+      - [x] e.g., one noun entry might result in (('li',),('di',))
+      - [x] from this list could derive list *of affix tuples* for
+        - [x] *any* first form [i[0] for i in list]
+        - [x] *any* second form [i[1] for i in list]
+        - [x] all three lists could be compiled with collections.Counter([iterable-or-mapping])
+          - [x] most popular would be .most_common(1)
+      - [x] This means we don't have to track correspondence between lc affixes and pl/imp affixes in the settings for users to fix/screw up
+        - [x] track in LIFT pssubclass
 
 ### Parser: access and store affix values in each LIFT sense
-- Each sense will already be marked for ps, read that
-- Field[@type='<form name> affixes']/form[@lang=analang]
-- values marked ~~for placement by -x/x-, so the parser could pick it up and use it correctly~~ in tuples (pfx,sfx).
-- Value will be picked up by affixes object
-- Value stored by parser object (via affix object method?)
+- [x] Each sense will already be marked for ps, read that
+- [ ] NO:Field[@type='<form name> affixes']/form[@lang=analang]
+- [x] in 'trait[@name="{}-infl-class"]'.format(self.psvalue())
+- [x] values marked ~~for placement by -x/x-, so the parser could pick it up and use it correctly~~ in tuples (pfx,sfx).
+- [x] Value will be picked up by affixes object
+- [x] Value stored by parser object (via affix object method?)
+  - [x] in LIFT
+  - [x] in affix catalog
 
 ### Method to draft root
-- Import method first (build confirmed affixes)
-- Known affix method
-  - This should cover use cases where lidata and didata would parse just l/d-, as would start with known affixes, which could be set just once.
-- lcs method last (bc requires user confirmation, will be required for all new affixes)
-  - find largest overlap between two forms (difflib.SequenceMatcher(t,t2).find_longest_match())
-    - This will collect common affix segments to the root
-- Not sure about this
-  - Filter prefixes by form.startswith(afx), suffixes w endswith(afx)
-  - afx can be string or tuple of strings (maybe test that first?)
-  - With two forms, do each, and if any from the one matches one from the other, assume that's your root
+- [x] Import method first (build confirmed affixes)
+- [x] Known affix method
+  - [x] This should cover use cases where lidata and didata would parse just l/d-, as would start with known affixes, which could be set just once.
+- [x] lcs method last (bc requires user confirmation, will be required for all new affixes)
+  - find ~~largest~~ overlaps between two forms (difflib.SequenceMatcher(t,t2).find_longest_match())
+    - [x] This will collect common affix segments to the root
+    - [x] subset this to find all (analyzable) root possibilities
+  - [x] try to build actual forms with known affixes on these root hypotheses
+- Evaluate roots ~~Not sure about this~~
+  - [x] Filter prefixes by form.startswith(afx), suffixes w endswith(afx)
+  - [ ] No:afx can be string or tuple of strings (maybe test that first?)
+  - [x] With two forms, do each, and if any from the one matches one from the other, ~~assume that's your root~~ Mark how many, track quality of match:
+    - [x] each form built on known affixes
+    - [x] known affixes for each form already present together
+    - [x] ps match on second form
 
 ### Parser: parse from two forms
-- This will *not* change the data fields. It only populates/changes the analysis in the lx field and the affix fields, so mistakes here should always be recoverable.
-- Need to parse lx and lc, pl and imp.
-- Populate affix fields (by calling or running before affix collector)
-- if lx (or lc) and second form, but no affix defns:
-  - If no lc, move lx to lc. This assumes lx was data, not analysis
-  - draft root
+- [ ] This will *not* change the data fields. It only populates/changes the analysis in the lx field and the affix fields, so mistakes here should always be recoverable.
+- [x] Need to parse lx from lc and (pl or imp).
+- [x] Populate affix fields (by calling or running before affix collector)
+- [x] if lx (or lc) and second form, but no affix defns:
+  - [x] If no lc, move lx to lc. This assumes lx was data, not analysis
+  - [x] draft root
 
 ### Procedure for one form only:
-- load affix collector
-- Make list of root hypotheses: form less affixes for that form (lc or second)
-  - process with with affix tuples correspondences, to put on second form
-  - I don't expect to have second forms where no lc exists, but should probably plan for this to happen eventually
-- For each (assuming list is nonzero)
-  - For each other form (from above)
-    - suggest rh plus other form affixes
-- present "None of the Above Button" >
-- Take user input, and store it.
-
-- lx should be a subset of lc, and maybe pl and imp
+- [x] load affix collector
+- [x] Make list of root hypotheses: form less affixes for that form (lc or second)
+  - [x] process with with affix tuples correspondences, to put on second form
+  - [x] ?:I don't expect to have second forms where no lc exists, but should probably plan for this to happen eventually
+- [x] For each (assuming list is nonzero)
+  - [x] For each other form (from above)
+    - [x] suggest rh plus other form affixes
+- [x] present "None of the Above Button" >
+- [x] Take user input, and store it.
+- [x] lx should be a subset of lc, and maybe pl and imp
 
 ### Method to build forms (check draft root against (two) forms)
-- Iterate over each lc known affix
-  - Check if root+affix =lc
-- Iterate over each known pl/imp affix
-  - Check if root-affix= form
-- If drafted root bulids lc&2nd with known affixes, 100% certainty
-- evaluate and act on lesser certainty
-  - new affixes
-  - segments common to two affixes: this is hard to show without a third form, or at least knowledge of the language family
-    - this should already be dealt with?
-  - suppletive root
-  - At some point we will need a user (who?) to confirm parsing, wherever a certainty threshold isn't reached:
-    - a new affix is found
+- [x] Iterate over each lc known affix
+  - [x] Check if root+affix =lc
+- [x] Iterate over each known pl/imp affix
+  - [x] Check if root-affix= form
+- If drafted root builds lc&2nd with known affixes, ~~100%~~ +2 certainty
+- [x] evaluate and act on lesser certainty
+  - [x] new affixes
+  - [x] segments common to two affixes: this is hard to show without a third form, or at least knowledge of the language family
+    - [x] this should already be dealt with?
+    - [x] If two different roots build forms on known affixes, the smaller root is taken.
+      - [x] prioritize known larger affixes over larger roots.
+  - [ ] suppletive root
+  - [x] At some point we will need a user (who?) to confirm parsing, wherever a certainty threshold isn't reached:
+    - [x] a new affix is found
+    - [x] once second form is there, present parsing for confirmation (according to settings for confirmation and auto-parsing)
 
-## Parse I (should be part of parse UI – one option)
+~~## Parse I (should be part of parse UI – one option)
 - *copy* lc > pl/imp
 - this assumes NO obligatory morphology
-- this allows NO check for ps
+- this allows NO check for ps~~
 
-## Parse II (Questionable value)
+~~## Parse II (Questionable value)
 - select 2 cuts
 - parse lc with gui buttons
-- maybe suggest pl/imp affixes on each?
+- maybe suggest pl/imp affixes on each?~~
 
 ## Parse III
-- only works where lc has *known affixes*
-- GUI still requires "other" button
-- Access stored pairs of affixes
-- method to see which are possibly present in lc
-- construct possible alternate (pl/imp) forms for presentation to user
+- [x] only works where lc has *known affixes*
+- [x] GUI still requires "other" button
+- [x] Access stored pairs of affixes
+- [x] method to see which are possibly present in lc
+- [x] construct possible alternate (pl/imp) forms for presentation to user
 
 # A-Z+T 1.1
 
 ## Papercuts
 - Make `change gloss` task
 - make `join/rename ps` task
-- Handle capitalisation well (where users input words with capitals)
+- Handle capitalization well (where users input words with capitals)
 - Should I pull NC from digraphs, and rely on NC=C setting?
 - Look at using "aa' as a digraph, v using VV=V setting do they both give the same v groups? Which one is better in terms of syllable profiles? (They should be the same...)
 - Consider putting AZT repo urls in AZT folder, not language data settings file (unlike the same settings for language data)
