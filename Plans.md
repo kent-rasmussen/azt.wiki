@@ -31,6 +31,10 @@
 - Don't do this:
   - What letters don't change between the plural and singular forms? Button for range (1, len(x)) letters missing from front and back, then all combos, right? Scroll this list, as there will be many options. When user selects one, a second frame opens with that root surrounded by prefix and plural boxes, asking the user what other letters are needed to build the plural/imperative form? Also toggle for which form it is we're building.
 
+## New Reports
+- pssubclass report
+- alphabet report/chart
+
 ## New settings (for morphology, sensitive to subcategories)
 - Store pairs of affixes from object
 
