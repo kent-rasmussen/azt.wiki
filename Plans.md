@@ -10,6 +10,13 @@
 - [x] keep taskchooser from showing up on reports
 - [ ] test sound function thoroughly
 
+## Remaining parse fn
+- [ ] once second form is given, if parse is rejected, offer another parse with shorter root.
+  - [ ] preserve set of root hypotheses,
+    - [ ] maybe order them, and
+    - [ ] ask about them in order
+    - [ ] or just exclude what was rejected, and evaluate for the best again.
+
 ## UI issues
 - [x] Parse page needs to ask about nouns and verbs at the same time
   - [x] Have a page with two scrolling columns, for noun options and verb options.
