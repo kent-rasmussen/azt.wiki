@@ -1,6 +1,13 @@
 # Todo - AZT
 
 # A-Z+T 1.0 release stoppers (parsing)
+self.exs.getexample
+self.datadict.refresh()
+self.datadict.getframeddata(senseid=senseid,check=check)
+framed.setframe(checktoadd,allframedlangs=True)
+text=framed.formatted(showtonegroup=False)
+self.verifybutton
+removesenseidfromgroup
 
 ## Papercuts
 - [ ] Read and write lift/header attributes creator, date?
