@@ -48,7 +48,7 @@ This page lays out the design criteria for [A-Z+T], from larger issues to more d
     - any speaker judgement can be undone through a cyclical process, if it is determined later by the group to have been wrong.
 # Document a Participatory Method
 To sufficiently document the work, the tool must
-## facilitate the collection not only of speaker judgments
+## facilitate the collection of speaker judgments
 ## facilitate the collection of sound files to confirm speaker judgments
 ## All data should be stored in a future proof manner
 That is, data should be encoded in unicode plain text, in a format which is
@@ -65,19 +65,22 @@ File names should be meaningful, including multiple identifiers like
 <!-- "including multiple identifiers like the form itself, its name or context, its gloss . . " What you are talking about here would be much easier to visual with an example or after you have discussed this later in the paper. -->
 For example:
   - `Nom-1s_poss__L_33cf6761-73e3-4224-8458-63602c3d54e7_example_magər_ga_mon_ma_milieu_.wav`
-  - Nom:Lexical Category
-  - 1s_poss__L:Frame name_
-  - 33cf6761-73e3-4224-8458-63602c3d54e7:Database GUID
-  - example:field name
-  - magər_ga:form
-  - mon_ma_milieu:gloss (composed)
+  - `Nom`: Lexical Category
+  - `1s_poss__L`: Frame name_
+  - `33cf6761-73e3-4224-8458-63602c3d54e7`: Database GUID
+  - `example`: field name
+  - `magər_ga`: form
+  - `mon_ma_milieu`: gloss (composed)
+
 Including this information in the audio filename makes the file system itself a searchable archive, useful to a much wider set of tools —including whatever sort,
 filter, and media playing functions are native to one's operating system.
 ## Additionally, the tool should generate reports which either link to or embed available recordings.
-## The tool must use a distributed, version controlled repository. It should in no other way depend on an internet connection
-Collaboration and archival are essential for team work.
-Work should have maximum robustness in the face of internet instabilities.
-## The tool itself should be cross-platform and built on open tools.
+This is a basis for archival in a publishable format
+## The tool must use a distributed, version controlled repository.
+Collaboration and archival are essential for team work
+## It should in no other way depend on an internet connection
+Work should have maximum robustness in the face of internet instabilities
+## The tool itself should be cross-platform and built on open tools
 This is to ensure the widest possible base of people who can maintain and use the tool in the future.
 
 
