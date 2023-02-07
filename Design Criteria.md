@@ -49,7 +49,12 @@ This page lays out the design criteria for [A-Z+T], from larger issues to more d
 # Document a Participatory Method
 To sufficiently document the work, the tool must
 ## facilitate the collection of speaker judgments
+These judgements are data, and any later reconstruction of speaker judgments depends on us recording
+  - whole utterances from sort
+  - whole glosses from sort
+  - sort group by lexeme (including transcriptions once given)
 ## facilitate the collection of sound files to confirm speaker judgments
+These confirm the sorting, as well as justify categorizations in publication
 ## All data should be stored in a future proof manner
 That is, data should be encoded in unicode plain text, in a format which is
 - a non-proprietary,
@@ -74,9 +79,9 @@ For example:
 
 Including this information in the audio filename makes the file system itself a searchable archive, useful to a much wider set of tools —including whatever sort,
 filter, and media playing functions are native to one's operating system.
-## Additionally, the tool should generate reports which either link to or embed available recordings.
+## The tool should generate reports which link or embed recordings
 This is a basis for archival in a publishable format
-## The tool must use a distributed, version controlled repository.
+## The tool must use a distributed, version controlled repository
 Collaboration and archival are essential for team work
 ## It should in no other way depend on an internet connection
 Work should have maximum robustness in the face of internet instabilities
