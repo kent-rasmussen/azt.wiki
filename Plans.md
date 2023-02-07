@@ -9,6 +9,9 @@ text=framed.formatted(showtonegroup=False)
 self.verifybutton
 removesenseidfromgroup
 
+Consider removing group numbers from UI. Call it 'this group'?
+Consider putting a word form in the upper part of the tone frame definition page, which may change with exemplification.
+
 ## Papercuts
 - [ ] Read and write lift/header attributes creator, date?
 - [ ] Not die from beginning if git user info isn't specified
