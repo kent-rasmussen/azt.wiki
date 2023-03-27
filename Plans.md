@@ -1,18 +1,18 @@
 # Todo - AZT
 
 # A-Z+T 1.0 release stoppers (parsing)
-French translation
-self.verifybutton
-removesenseidfromgroup
+- [ ] French translation
+- [ ] self.verifybutton
+- [ ] removesenseidfromgroup
 
-Consider removing group numbers from UI. Call it 'this group'?
-Consider putting a word form in the upper part of the tone frame definition page, which may change with exemplification.
+- [ ] Consider removing group numbers from UI. Call it 'this group'?
+- [ ] Consider putting a word form in the upper part of the tone frame definition page, which may change with exemplification.
 
 # Version 1.1+
 
 ## New Reports
-- pssubclass report
-- alphabet report/chart
+- [ ] pssubclass report
+- [ ] alphabet report/chart
 
 ## Papercuts
 - [ ] Read and write lift/header attributes creator, date?
@@ -22,26 +22,26 @@ Consider putting a word form in the upper part of the tone frame definition page
 - [x] keep taskchooser from showing up on reports
 - [ ] test sound function thoroughly
 
-- Make `change gloss` task
-- make `join/rename ps` task
-- Handle capitalization well (where users input words with capitals)
-- Should I pull NC from digraphs, and rely on NC=C setting?
-- Look at using "aa' as a digraph, v using VV=V setting do they both give the same v groups? Which one is better in terms of syllable profiles? (They should be the same...)
-- Consider putting AZT repo urls in AZT folder, not language data settings file (unlike the same settings for language data)
-- 'Please wait' has black bars in left and bottom in Windows
-- Solicit languages (from users or the general populus) that need other scripts
-- Incorporate GSRfL stylesheets to AZT
-  - Catch up XLP stylesheets to GSRfL
-- Try out different fonts, and font variations, in fonts.py, to see which ones work. See if we can run azt in just those fonts, and not have to switch between charis and andika*
+- [ ] Make `change gloss` task
+- [ ] make `join/rename ps` task
+- [ ] Handle capitalization well (where users input words with capitals)
+- [ ] Should I pull NC from digraphs, and rely on NC=C setting?
+- [ ] Look at using "aa' as a digraph, v using VV=V setting do they both give the same v groups? Which one is better in terms of syllable profiles? (They should be the same...)
+- [ ] Consider putting AZT repo urls in AZT folder, not language data settings file (unlike the same settings for language data)
+- [ ] 'Please wait' has black bars in left and bottom in Windows
+- [ ] Solicit languages (from users or the general populus) that need other scripts
+- [ ] Incorporate GSRfL stylesheets to AZT
+  - [ ] Catch up XLP stylesheets to GSRfL
+- [ ] Try out different fonts, and font variations, in fonts.py, to see which ones work. See if we can run azt in just those fonts, and not have to switch between charis and andika*
   - http://dmtr.org/ff.php#Font
 
 ## Document background preparation to do
-- Look at parts of speech, and decide what are likely good frames
-- Either based on the family, related languages, or on what is known if the language itself.
-- Think through recording needs and equipment, including environment and training required.
+- [ ] Look at parts of speech, and decide what are likely good frames
+- [ ] Either based on the family, related languages, or on what is known if the language itself.
+- [ ] Think through recording needs and equipment, including environment and training required.
 
 # Hardware
-- Can we facilitate the purchase of a lot for people who can front the money?
+- [ ] Can we facilitate the purchase of a lot for people who can front the money?
    # Pi w keyboard: check out current options for CPU, ram
    # Projector usb-C, ?with battery backup
    # Battery: large capacity, usb-C
