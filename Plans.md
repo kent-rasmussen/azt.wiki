@@ -43,11 +43,11 @@
 
 # Hardware
 - [ ] Can we facilitate the purchase of a lot for people who can front the money?
-   # Pi w keyboard: check out current options for CPU, ram
-   # Projector usb-C, ?with battery backup
-   # Battery: large capacity, usb-C
-   # <$200
-   # Mouse
+   - Pi w keyboard: check out current options for CPU, ram
+   - Projector usb-C, ?with battery backup
+   - Battery: large capacity, usb-C
+   - <$200
+   - Mouse
 
 ## Transcriber
 - pause between syllables
