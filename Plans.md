@@ -1,12 +1,13 @@
 # Todo - AZT
 
-# A-Z+T 1.0 release stoppers (parsing)
+# A-Z+T 1.0 release stopperss
 - [ ] French translation
-- [ ] self.verifybutton
-- [ ] removesenseidfromgroup
-
-- [ ] Consider removing group numbers from UI. Call it 'this group'?
-- [ ] Consider putting a word form in the upper part of the tone frame definition page, which may change with exemplification.
+- [ ] under the hood
+  - [ ] self.verifybutton
+  - [ ] removesenseidfromgroup
+- [ ] user interface
+  - [ ] Consider removing group numbers from UI. Call it 'this group'?
+  - [ ] Consider putting a word form in the upper part of the tone frame definition page, which may change with exemplification.
 
 # Version 1.1+
 
