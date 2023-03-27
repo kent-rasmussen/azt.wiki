@@ -1,16 +1,18 @@
 # Todo - AZT
 
 # A-Z+T 1.0 release stoppers (parsing)
-self.exs.getexample
-self.datadict.refresh()
-self.datadict.getframeddata(senseid=senseid,check=check)
-framed.setframe(checktoadd,allframedlangs=True)
-text=framed.formatted(showtonegroup=False)
+French translation
 self.verifybutton
 removesenseidfromgroup
 
 Consider removing group numbers from UI. Call it 'this group'?
 Consider putting a word form in the upper part of the tone frame definition page, which may change with exemplification.
+
+# Version 1.1+
+
+## New Reports
+- pssubclass report
+- alphabet report/chart
 
 ## Papercuts
 - [ ] Read and write lift/header attributes creator, date?
@@ -19,6 +21,126 @@ Consider putting a word form in the upper part of the tone frame definition page
 - [ ] Git ignore *must* be complete before first commit, it will take in unwanted files!
 - [x] keep taskchooser from showing up on reports
 - [ ] test sound function thoroughly
+
+- Make `change gloss` task
+- make `join/rename ps` task
+- Handle capitalization well (where users input words with capitals)
+- Should I pull NC from digraphs, and rely on NC=C setting?
+- Look at using "aa' as a digraph, v using VV=V setting do they both give the same v groups? Which one is better in terms of syllable profiles? (They should be the same...)
+- Consider putting AZT repo urls in AZT folder, not language data settings file (unlike the same settings for language data)
+- 'Please wait' has black bars in left and bottom in Windows
+- Solicit languages (from users or the general populus) that need other scripts
+- Incorporate GSRfL stylesheets to AZT
+  - Catch up XLP stylesheets to GSRfL
+- Try out different fonts, and font variations, in fonts.py, to see which ones work. See if we can run azt in just those fonts, and not have to switch between charis and andika*
+  - http://dmtr.org/ff.php#Font
+
+## Document background preparation to do
+- Look at parts of speech, and decide what are likely good frames
+- Either based on the family, related languages, or on what is known if the language itself.
+- Think through recording needs and equipment, including environment and training required.
+
+# Hardware
+- Can we facilitate the purchase of a lot for people who can front the money?
+   # Pi w keyboard: check out current options for CPU, ram
+   # Projector usb-C, ?with battery backup
+   # Battery: large capacity, usb-C
+   # <$200
+   # Mouse
+
+## Transcriber
+- pause between syllables
+- There's a difference between words, makes shakes now pronounced
+- inappropriate tweak between adjacent letters of same value (should be even tone)
+
+## Project organization and status
+Table somewhere to report status on a higher level
+  - ps v profile
+  - some 'done' value for each of C, V, and tone
+    - Sort: number of checks with
+      - no tosort
+      - all verified groups
+      - no tojoin
+    - Name: number of checks with
+      - no integer groups
+    - Record: number of checks with
+      - recorded True?
+  - if group names listed, should be in same order
+  - allows *click to go there* (could replace task chooser)
+
+
+## Consider a lift merge function in lift.py,
+- take a three way merge between lift files, maybe with origin.
+- For each guide, check everything not in a sense, for each sense check is intervals, except for identifiers for examples.
+- Wherever something has added to one, add to outcome. Do easy stuff first, then limit to others.
+- The stuff I was looking at today should be done automatically.*
+
+## Alphabet chart example selection
+- start with pictured, then with S1=S2, etc
+- Give a scrollbar of buttons, one for each letter
+- Letter buttons organized like group buttons, to scroll through them until you like one
+- Ultimately output to Jason or whatever the alpha program uses, also to file for loading later to keep working, and for posterity
+
+## AZT 2.0 step 1
+- On clicking "sort", put up a brief set of instructions with a QR code, instructions everyone to go there on their phones.
+- Sort then, according to 2.0 rules. Until everyone is happy, then move on
+- At first, should probably click for each slice of sorting
+- Could have in instruction wall what is being sorted on, in case anyone gets lost, or forgets the basic rules
+
+## Starting a database in a new related language
+- Add second language
+- Keep first language as a second analysis language, or as a gloss? (Have both as options?)
+- Once second analysis is added, can we just switch and continue?
+- Think about outputs, including comparison tables
+- Long term, do I want this as an option (to analyze multiple languages in one database)
+- Or should I rather work on tools to help comparison?
+- Dialect analysis considerations
+  - Glosslang frames could not change, neither in the frame, nor in a given example (without causing problems for the other analang, as there is just one value per glosslang)
+  - so if name and glossing are not the same, make a different frame
+  - This would only apply in a multilingual dictionary when multiple languages have forms in an entry, sharing one or more sense. In this case, glossing should be the same, though all the form fields (lx,lc,pl,imp) could have different values by language
+    - if two languages do not share an entry, they won't share and senses (and therefore won't share any examples), and can have independent glossing.
+  - Not sure if multiple senses just for sense variation between dialects is a good idea.
+    - I don't know that there's a way to show which sense goes with which language.
+      - could have one sense with forms in one language, and another sense with forms in the other.
+        - this would require robust logic to not die on a sense missing a language form.
+    - ?So if you need different definitions or glossing, you probably want different entries; bummer for comparative work.
+  - Also, if we elicit one language through another, at least some of those entries will require (sooner or later) at least tweaks to the glossing/defns. So whatever UI does this we need a way to split an entry by language when doing so, to preserve the original glossing for the other language.
+    - 'which language do you want to change the gloss for?'
+  - Set up frames for dialect analysis
+    - We can use the same tone frames if they work in each dialect, or
+      - A frame would have multiple analang forms, which would simply be ignored when not requested (as either analang or glosslang for the other)
+    - simply define other frames, and some will have some languages, and others would have others.
+    - This would mean that frames would continue to *not* be coded for language, other than storing language frame coded by analang code.
+    - To do this, would need a modify frame page, to add new analang data (should keep glosses unmodifiable)
+      - This same page could change the frame name
+  - I should need to think through how to do multiple analangs in reports
+
+# Installation issues
+- Why is numpy not installing for win_amd64?
+- Copy modules to AZT modules dir for windows users
+- Figure out how to add icon to windows shortcut
+  - may be a naming character problem
+
+# Sort Orders
+- How to tell the computer in UI which should precede others
+  - Showing in order
+  - Where to store that
+
+  # Frame Editor
+  - Change frame name?
+  - Would need to iterate across lift, for all profiles
+  - Do I want to allow modification of frame content?
+  - Copy of existing frame? Error on same name....
+  - Sourced by window listing frame names and forms
+  - Name change in toneframe, status, and lift
+  - N.B. : this will be powerful, and to be done with care, at it will change the location field for entries in your database.
+  - Maybe add a check against doing this when it would damage something?
+  - Lots of frames; is 24 much?
+    - How to investigate these questions without multiplying so many frames?
+    - How to show only relevant frames
+  - Header buttons should hide the column or row, come back on a "show all" button in corner
+
+# Mostly done stuff
 
 ## Remaining parse fn
 - [ ] once second form is given, if parse is rejected, offer another parse with shorter root.
@@ -48,10 +170,6 @@ Consider putting a word form in the upper part of the tone frame definition page
 - [x] If parsing after giving second form, don't offer selection of second form
 - Don't do this:
   - What letters don't change between the plural and singular forms? Button for range (1, len(x)) letters missing from front and back, then all combos, right? Scroll this list, as there will be many options. When user selects one, a second frame opens with that root surrounded by prefix and plural boxes, asking the user what other letters are needed to build the plural/imperative form? Also toggle for which form it is we're building.
-
-## New Reports
-- pssubclass report
-- alphabet report/chart
 
 ## New settings (for morphology, sensitive to subcategories)
 - Store pairs of affixes from object
@@ -233,147 +351,31 @@ Consider putting a word form in the upper part of the tone frame definition page
 
 # A-Z+T 1.1
 
-## Papercuts
-- Make `change gloss` task
-- make `join/rename ps` task
-- Handle capitalization well (where users input words with capitals)
-- Should I pull NC from digraphs, and rely on NC=C setting?
-- Look at using "aa' as a digraph, v using VV=V setting do they both give the same v groups? Which one is better in terms of syllable profiles? (They should be the same...)
-- Consider putting AZT repo urls in AZT folder, not language data settings file (unlike the same settings for language data)
-- 'Please wait' has black bars in left and bottom in Windows
-- Solicit languages (from users or the general populus) that need other scripts
-- Incorporate GSRfL stylesheets to AZT
-  - Catch up XLP stylesheets to GSRfL
-- Try out different fonts, and font variations, in fonts.py, to see which ones work. See if we can run azt in just those fonts, and not have to switch between charis and andika*
-  - http://dmtr.org/ff.php#Font
-
-## Document background preparation to do
-- Look at parts of speech, and decide what are likely good frames
-- Either based on the family, related languages, or on what is known if the language itself.
-- Think through recording needs and equipment, including environment and training required.
 
 ## General efficiency issues
 - Remove all build fns, replace with try blocks
 
 ## Make lift class more OO
-- Method to return senses, etc as objects, use those internally and elsewhere
-- Find and modify object nodes, rather than getting and putting text
-  - How to manage the question of when you make the empty node?
-    - if logic assumes a node object to write to, no object could break it.
-    - If it doesn't get filled with info, are we just creating lots of empty nodes?
-    - we could maybe have an attribute to mark modified, remove those without?
-      - when would this be? not on all lift writes, as they are frequent...
-- How to superclass XML nodes?
-- Use classes for entry, sense, example, etc
-- Distinguish examples by language form@lang/text
-  - (Location and?) tone form fields should be coded by analang, so multiple languages can store distinguishable data in the same example (is this a good idea?)
+- [x] Method to return senses, etc as objects, use those internally and elsewhere
+- [x] Find and modify object nodes, rather than getting and putting text
+  - [x] How to manage the question of when you make the empty node?
+    - [x] if logic assumes a node object to write to, no object could break it.
+    - [x] create object on populate (extra try block)
+    - [x] ~~If it doesn't get filled with info, are we just creating lots of empty nodes?~~
+    - [x] we could maybe have an attribute to mark modified, remove those without?
+      - [x] when would this be? not on all lift writes, as they are frequent...
+- [x] How to superclass XML nodes?
+- [x] Use classes for entry, sense, example, etc
+- [x] Distinguish examples by language form@lang/text
+  - ~~(Location and?) tone form fields should be coded by analang, so multiple languages can store distinguishable data in the same example (is this a good idea?)~~
+  - [x] use annotationlang
   - Think through whether we want a frame and/or example with a different name for each language... Probably not
   - *Forms to search* should be lexemes, so we get root C and V positioning
     - We really should optimize this better, if it is to be run often...
 
 ## How much of the formatting object is really necessary?
-- What could be replaced by methods?
-- Methods could ask or set, as with other methods
-- Would methods be more or less efficient?
+- [x] What could be replaced by methods? ALL
+- [x] Methods could ask or set, as with other methods
+- [x] Would methods be more or less efficient? MUCH MORE
 
 ## What other modules could should be able to be run independently?
-
-## Consider a lift merge function in lift.py,
-- take a three way merge between lift files, maybe with origin.
-- For each guide, check everything not in a sense, for each sense check is intervals, except for identifiers for examples.
-- Wherever something has added to one, add to outcome. Do easy stuff first, then limit to others.
-- The stuff I was looking at today should be done automatically.*
-
-## Transcriber
-- pause between syllables
-- There's a difference between words, makes shakes now pronounced
-- inappropriate tweak between adjacent letters of same value (should be even tone)
-
-## Project organization and status
-Table somewhere to report status on a higher level
-  - ps v profile
-  - some 'done' value for each of C, V, and tone
-    - Sort: number of checks with
-      - no tosort
-      - all verified groups
-      - no tojoin
-    - Name: number of checks with
-      - no integer groups
-    - Record: number of checks with
-      - recorded True?
-  - if group names listed, should be in same order
-  - allows *click to go there* (could replace task chooser)
-
-
-## Alphabet chart example selection
-- start with pictured, then with S1=S2, etc
-- Give a scrollbar of buttons, one for each letter
-- Letter buttons organized like group buttons, to scroll through them until you like one
-- Ultimately output to Jason or whatever the alpha program uses, also to file for loading later to keep working, and for posterity
-
-## AZT 2.0 step 1
-- On clicking "sort", put up a brief set of instructions with a QR code, instructions everyone to go there on their phones.
-- Sort then, according to 2.0 rules. Until everyone is happy, then move on
-- At first, should probably click for each slice of sorting
-- Could have in instruction wall what is being sorted on, in case anyone gets lost, or forgets the basic rules
-
-## Starting a database in a new related language
-- Add second language
-- Keep first language as a second analysis language, or as a gloss? (Have both as options?)
-- Once second analysis is added, can we just switch and continue?
-- Think about outputs, including comparison tables
-- Long term, do I want this as an option (to analyze multiple languages in one database)
-- Or should I rather work on tools to help comparison?
-- Dialect analysis considerations
-  - Glosslang frames could not change, neither in the frame, nor in a given example (without causing problems for the other analang, as there is just one value per glosslang)
-  - so if name and glossing are not the same, make a different frame
-  - This would only apply in a multilingual dictionary when multiple languages have forms in an entry, sharing one or more sense. In this case, glossing should be the same, though all the form fields (lx,lc,pl,imp) could have different values by language
-    - if two languages do not share an entry, they won't share and senses (and therefore won't share any examples), and can have independent glossing.
-  - Not sure if multiple senses just for sense variation between dialects is a good idea.
-    - I don't know that there's a way to show which sense goes with which language.
-      - could have one sense with forms in one language, and another sense with forms in the other.
-        - this would require robust logic to not die on a sense missing a language form.
-    - ?So if you need different definitions or glossing, you probably want different entries; bummer for comparative work.
-  - Also, if we elicit one language through another, at least some of those entries will require (sooner or later) at least tweaks to the glossing/defns. So whatever UI does this we need a way to split an entry by language when doing so, to preserve the original glossing for the other language.
-    - 'which language do you want to change the gloss for?'
-  - Set up frames for dialect analysis
-    - We can use the same tone frames if they work in each dialect, or
-      - A frame would have multiple analang forms, which would simply be ignored when not requested (as either analang or glosslang for the other)
-    - simply define other frames, and some will have some languages, and others would have others.
-    - This would mean that frames would continue to *not* be coded for language, other than storing language frame coded by analang code.
-    - To do this, would need a modify frame page, to add new analang data (should keep glosses unmodifiable)
-      - This same page could change the frame name
-  - I should need to think through how to do multiple analangs in reports
-
-# Installation issues
-- Why is numpy not installing for win_amd64?
-- Copy modules to AZT modules dir for windows users
-- Figure out how to add icon to windows shortcut
-  - may be a naming character problem
-
-# Sort Orders
-- How to tell the computer in UI which should precede others
-  - Showing in order
-  - Where to store that
-
-# Frame Editor
-- Change frame name?
-- Would need to iterate across lift, for all profiles
-- Do I want to allow modification of frame content?
-- Copy of existing frame? Error on same name....
-- Sourced by window listing frame names and forms
-- Name change in toneframe, status, and lift
-- N.B. : this will be powerful, and to be done with care, at it will change the location field for entries in your database.
-- Maybe add a check against doing this when it would damage something?
-- Lots of frames; is 24 much?
-  - How to investigate these questions without multiplying so many frames?
-  - How to show only relevant frames
-- Header buttons should hide the column or row, come back on a "show all" button in corner
-
-# Hardware
-- Can we facilitate the purchase of a lot for people who can front the money?
-   # Pi w keyboard: check out current options for CPU, ram
-   # Projector usb-C, ?with battery backup
-   # Battery: large capacity, usb-C
-   # <$200
-   # Mouse
