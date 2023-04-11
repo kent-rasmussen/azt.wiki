@@ -8,6 +8,8 @@
 - [ ] user interface
   - [ ] Consider removing group numbers from UI. Call it 'this group'?
   - [ ] Consider putting a word form in the upper part of the tone frame definition page, which may change with exemplification.
+- [ ] Segment reports by sort groups (not current form)
+- [ ] pick up images for demo dbs
 
 # Version 1.1+
 
