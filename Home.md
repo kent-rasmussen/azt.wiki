@@ -2,7 +2,7 @@ See first [What A-Z+T Does and Doesn't Do](What-AZT-does)
 
 # Philosophical
 * [Here](pdf/Design%20Criteria.pdf) is a one page PDF description of my design criteria for [A-Z+T].
-* [Here](pdf/Emic%20First%20Phonology_paper.pdf) is a four page PDF justification of two positions underpinning the work [A-Z+T] is designed to support:
+* [Here](pdf/Phonology%20First_paper.pdf) is a ten page PDF justification of two positions underpinning the work [A-Z+T] is designed to support:
   - starting with data collected in the language of wider communication (LWC).
   - collecting categorical judgments before assigning value to any item or group.
 * [This page](tone-group-correlation) explains how [A-Z+T] analyzes surface groups to draft tone underlying form groups.
