@@ -7,3 +7,4 @@ This chart is intended to visualize the process of
 - correlating groups in one slice with groups in other slices
 
 ![AZT Process Flow Chart](images/AZT%20Process%20Flow%20Chart.png)
+image credit: Kimberly Rasmussen
