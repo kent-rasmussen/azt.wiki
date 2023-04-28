@@ -1,23 +1,40 @@
 # Todo - AZT
 
-# A-Z+T 1.0 release stopperss
+# A-Z+T 1.0 release stoppers
+- [x] Segment interpretation settings saving and operating as expected!!
 - [ ] French translation
-- [ ] under the hood
-  - [ ] self.verifybutton
-  - [ ] removesenseidfromgroup
-- [ ] user interface
-  - [ ] Consider removing group numbers from UI. Call it 'this group'?
-  - [ ] Consider putting a word form in the upper part of the tone frame definition page, which may change with exemplification.
+- [x] under the hood
+  - [x] self.verifybutton
+  - [x] removesenseidfromgroup
+- [x] user interface
+  - [x] Consider removing group numbers from UI. Call it 'this group'?
 - [ ] Segment reports by sort groups (not current form)
-- [ ] pick up images for demo dbs
+- [ ] figure out sorting by root position (even if full implementation for v1.1)
+- [ ] figure out filtering by noun/verb class (even if full implementation for v1.1)
+- [ ] decide what to do with ad hoc groups, either to maintain (and update), or drop altogether
 
 # Version 1.1+
+
+## Tone Frame exemplification
+- [ ] put real lexical examples, in place of < x lang word>
+- [ ] put 'change word' button on the top.
+  - will need to work in the case of asking for gloss languages not in the lexicon
+    - just list <word> in this case?
+    - unselect least populous gloss? I don't like this
+    - list upfront the number of glosses in each lang: do this in any case
+      - maybe also the number of entries with this, that, and the other glosses.
+- [ ] finish each line with a colon (?), followed by example ?as currently formatted
+  - Not sure how well this would work
 
 ## New Reports
 - [ ] pssubclass report
 - [ ] alphabet report/chart
 
+## Data collection
+- [ ] consider collecting recordings first, then first transcription.
+
 ## Papercuts
+- [ ] pick up images for demo dbs doesn't seem to be consistently working
 - [ ] Read and write lift/header attributes creator, date?
 - [ ] Not die from beginning if git user info isn't specified
 - [ ] New project needs to have git init, or else not die
