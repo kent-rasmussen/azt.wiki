@@ -13,6 +13,8 @@
 - [ ] figure out sorting by root position (even if full implementation for v1.1)
 - [ ] figure out filtering by noun/verb class (even if full implementation for v1.1)
 - [ ] decide what to do with ad hoc groups, either to maintain (and update), or drop altogether
+- [ ] fix add words crashing on no words
+- [ ] fix no error on new language when directory already exists
 
 # Version 1.1+
 
