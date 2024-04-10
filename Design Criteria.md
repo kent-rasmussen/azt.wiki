@@ -9,8 +9,7 @@ This page lays out the design criteria for [A-Z+T], from larger issues to more d
   - Icons should accompany instructions, for more immediate visual clarity.
   - Utterances are presented in their entirety, so users compare whole utterences with whole utterances (i.e., 'two dogs' rather than '2 + the plural of dog').
 <!-- Consider giving an example or further explanation of "in sufficient context".  -->
-- In most cases, the user should simply select from an appropriately minimal set of options. For instance,
-<!-- Seems like it should be "appropriate minimal set" instead of "appropriately" -->
+- In most cases, the user should simply select from an appropriately minimal set of options. For instance, <!-- Seems like it should be "appropriate minimal set" instead of "appropriately" -->
   - Syllable profiles are selected from those actually present in the current lexical category.
   - Lexical categories are selected from a list of those present in the database.
 - Where keyboard entry is needed, users should be presented with one field at a time, to minimize the possibility of putting data in the wrong field. For instance,
