@@ -17,7 +17,7 @@ This page lays out the design criteria for [A-Z+T], from larger issues to more d
 
 ### In addition to the need to meaningfully engage the computer novice, the tool should respect the various competences participants may have, e.g., language, analysis, logistics or management.  
 - Where possible, tasks should depend largely (or entirely) on just one competency. For instance,
-<!-- It may be challenging for readers to imagine what you mean by appropriate incorporating competencies (language, analysis, logistics, and management) in the tool, and why this would remove barriers to participation. Consider giving an example or explaining further. -->
+  <!-- It may be challenging for readers to imagine what you mean by appropriate incorporating competencies (language, analysis, logistics, and management) in the tool, and why this would remove barriers to participation. Consider giving an example or explaining further. -->
   - Sort tasks depend on native competence in the language only.
   - Transcription tasks depend on transcription competence only.
 - the tool should never present a decision in a way that depends on a competence unnecessary to that decision.
