@@ -26,7 +26,7 @@ This page lays out the design criteria for [A-Z+T], from larger issues to more d
   - Sorting tasks generally do not reference group names (except as numbers); knowning phonetic values of surface sort groups is not required for the sorting process.
 ### All other tasks should be managed by the tool, outside of the view of the user.
 - All tasks that can be automated should be. This includes anything not depending on human judgment, either of language comptetence or analysis. For instance,
-<!-- Consider adding some words to clarify which tasks you are not talking about here--the ones you just mentioned--but restate these in summary before moving on. Something like "All other tasks besides the user interface and to appropriately incorporate user competencies should be managed. . ." -->
+  <!-- Consider adding some words to clarify which tasks you are not talking about here--the ones you just mentioned--but restate these in summary before moving on. Something like "All other tasks besides the user interface and to appropriately incorporate user competencies should be managed. . ." -->
   - Deciding which tasks the user(s) are ready to do, based on work done so far.
   - Selecting the largest (or next) slice of data to work with
   - Recording individual decisions to the database
@@ -46,9 +46,9 @@ This page lays out the design criteria for [A-Z+T], from larger issues to more d
   - the chaos natural to the participatory collection of data.
     - any speaker judgement can be undone through a cyclical process, if it is determined later by the group to have been wrong.
 # Document a Participatory Method
-To sufficiently document the work, the tool must
+To sufficiently document the work, the tool must do each of the following.
 ## facilitate the collection of speaker judgments
-These judgements are data, and any later reconstruction of speaker judgments depends on us recording
+These judgments are data, and any later reconstruction of speaker judgments depends on us recording
   - whole utterances from sort
   - whole glosses from sort
   - sort group by lexeme (including transcriptions once given)
