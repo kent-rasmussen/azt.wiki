@@ -4,7 +4,8 @@ This page lays out the design criteria for [A-Z+T], from larger issues to more d
 
 # Facilitate a Participatory Method
 ## Not pose any significant barrier to participation
-### The user interface should be intuitive and require no more than one hour of orientation for someone who has never used a computer before
+This criteria is critical, and will be measured in the following four ways:
+### 1. The user interface should be intuitive and require no more than one hour of orientation for someone who has never used a computer before
 - Decisions the user is asked to make should be straightforward and presented in sufficient context to make the point clear. For instance,
   - Icons should accompany instructions, for more immediate visual clarity.
   - Utterances are presented in their entirety, so users compare whole utterences with whole utterances (i.e., 'two dogs' rather than '2 + the plural of dog').
@@ -15,7 +16,7 @@ This page lays out the design criteria for [A-Z+T], from larger issues to more d
 - Where keyboard entry is needed, users should be presented with one field at a time, to minimize the possibility of putting data in the wrong field. For instance,
   - tone frame definition requires the user input content before and after the form in each language, resulting in six (6) fields for a language form and two gloss languages. Each of these is set in its own window.
 
-### In addition to the need to meaningfully engage the computer novice, the tool should respect the various competences participants may have, e.g., language, analysis, logistics or management.  
+### 2. In addition to the need to meaningfully engage the computer novice, the tool should respect the various competences participants may have, e.g., language, analysis, logistics or management.  
 - Where possible, tasks should depend largely (or entirely) on just one competency. For instance,
   <!-- It may be challenging for readers to imagine what you mean by appropriate incorporating competencies (language, analysis, logistics, and management) in the tool, and why this would remove barriers to participation. Consider giving an example or explaining further. -->
   - Sort tasks depend on native competence in the language only.
@@ -24,7 +25,7 @@ This page lays out the design criteria for [A-Z+T], from larger issues to more d
 <!-- It is difficult for readers to imagine what you mean by "the tool should never present a decision in a way that depends on a competence unnecessary to that decision." Please give an example or explain further. -->
   - Transcription tasks reference sound files, so transcription can be done without native comptetence.
   - Sorting tasks generally do not reference group names (except as numbers); knowning phonetic values of surface sort groups is not required for the sorting process.
-### All other tasks should be managed by the tool, outside of the view of the user.
+### 3. All other tasks should be managed by the tool, outside of the view of the user.
 - All tasks that can be automated should be. This includes anything not depending on human judgment, either of language comptetence or analysis. For instance,
   <!-- Consider adding some words to clarify which tasks you are not talking about here--the ones you just mentioned--but restate these in summary before moving on. Something like "All other tasks besides the user interface and to appropriately incorporate user competencies should be managed. . ." -->
   - Deciding which tasks the user(s) are ready to do, based on work done so far.
@@ -37,7 +38,7 @@ This page lays out the design criteria for [A-Z+T], from larger issues to more d
   - analyzing, sorting, filtering and presenting data in reports
 - The tool should automatically record judgments in real time, rather than wait for the initiative or confirmation of the user.
   - This would allow for maximum interruptibility in the face of power outages and other electrical inconsistencies.
-### The logic and function of the tool must be highly fault tolerant
+### 4. The logic and function of the tool must be highly fault tolerant
 - whether a fault might come from
   - inexperience with computers
     - clicking with the mouse on the wrong place (or wrong button) should be easily recoverable
