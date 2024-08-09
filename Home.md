@@ -1,13 +1,14 @@
 See first [What A-Z+T Does and Doesn't Do](What-AZT-does)
 
 # Philosophical
-* [Here](pdf/Design%20Criteria.pdf) is a one page PDF description of my design criteria for [A-Z+T].
-* [Here](pdf/Phonology%20First_paper.pdf) is a ten page PDF justification of two positions underpinning the work [A-Z+T] is designed to support:
+* [Here](https://github.com/kent-rasmussen/azt/wiki/Design-Criteria) are my design criteria for [A-Z+T].
+* A published   eleven (11) page book chapter justifying Phonology First, the philosophy underpinning the work [A-Z+T] is designed to support, is hosted [here](https://hdl.handle.net/10125/74745) ([direct link](https://scholarspace.manoa.hawaii.edu/bitstreams/ef2065ca-13ea-4e0e-b73b-68e0fc64e99e/download)):
   - starting with data collected in the language of wider communication (LWC).
   - collecting categorical judgments before assigning value to any item or group.
 * [This page](tone-group-correlation) explains how [A-Z+T] analyzes surface groups to draft tone underlying form groups.
 
 # Practical
+* A published 16 page book chapter describing [A-Z+T] is hosted [here](https://hdl.handle.net/10125/74754) ([direct link](https://scholarspace.manoa.hawaii.edu/bitstreams/01dfadab-c568-4a3b-9da3-0e85c495535e/download))
 * see a [process overview](Process-Overview) for [A-Z+T].
 * See [Updating](Updating) to use the most recent version of [A-Z+T]
 * [Here](UI) are some notes on the user interface.
