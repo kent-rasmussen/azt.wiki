@@ -33,7 +33,11 @@ The sort process would then look like this:
   - When not assigned, may select a group to verify (again).
   - Additionally, at least one client would need to be able to nagivate from one task or slice to another.
     - It may be a better option to separate different tasks into different client apps.
-This process could initially take place within the current [A-Z+T] infrastructure, if clicking on "Sort!" produces a server with its address displayed in a QR code, with which people could scan to load a relevant page (running react, or whatever) to do the sorting. This would then allow for the nultiple and contradictory sorting, within the framework already present.
+This process could initially take place within the current [A-Z+T] infrastructure, if clicking on "Sort!" produces a server with its address displayed in a QR code, with which people could scan to load a relevant page (running react, or whatever) to do the sorting. This would then allow for the multiple and contradictory sorting, within the framework already present.
+
+# Adding Transcription
+pip install -U openai-whisper #triton, numba, torch
+charset-normalizer-3.3.2 fsspec-2024.3.1 llvmlite-0.42.0 networkx-3.2.1 numba-0.59.1 numpy-1.26.4 nvidia-cublas-cu12-12.1.3.1 nvidia-cuda-cupti-cu12-12.1.105 nvidia-cuda-nvrtc-cu12-12.1.105 nvidia-cuda-runtime-cu12-12.1.105 nvidia-cudnn-cu12-8.9.2.26 nvidia-cufft-cu12-11.0.2.54 nvidia-curand-cu12-10.3.2.106 nvidia-cusolver-cu12-11.4.5.107 nvidia-cusparse-cu12-12.1.0.106 nvidia-nccl-cu12-2.19.3 nvidia-nvjitlink-cu12-12.4.99 nvidia-nvtx-cu12-12.1.105 openai-whisper-20231117 regex-2023.12.25 requests-2.31.0 tiktoken-0.6.0 torch-2.2.2 triton-2.2.0 typing-extensions-4.10.0
 
 [A-Z+T]:  https://github.com/kent-rasmussen/azt
 [WeSay]:  https://software.sil.org/wesay/
