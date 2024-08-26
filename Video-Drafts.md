@@ -1,5 +1,5 @@
-- Here is a video that shows [how to show menus](videos/HowToShowA−Z+TMenus.mp4).
-- Here is a video that shows [Parsing in A−Z+T](videos/ParsinginA−Z+T.mp4).
+- Here is a video that shows [how to show menus](videos/HowToShowAZTMenus.mp4).
+- Here is a video that shows [Parsing in A−Z+T](videos/ParsinginAZT.mp4).
 
 - Here is a video that shows [how I transcribe the tone groups sorted in frames](videos/Transcription.mp4).
 - Here's one that deals with [using praat to verify sound recordings](videos/PraatVerification.mp4).
