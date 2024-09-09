@@ -1,7 +1,7 @@
 # Todo - AZT
 
 # A-Z+T 1.0 release stoppers
-- [ ] Figure out why CS isn't working (not in setttings?)
+- [ ] Figure out why CS isn't working (not in settings?)
 - [x] Segment interpretation settings saving and operating as expected!!
 - [ ] French translation
 - [x] under the hood
