@@ -2,11 +2,13 @@
 
 # A-Z+T 1.0 release stoppers
 *This is the A−Z+T feature set required for largely independent use from start to Alphabet chart, to tone data collection*
-- [ ] Output Alpabet chart with
-  - [ ] one default set of characters to display (all consonant and vowel groups, which show up anywhere)
-  - [ ] one default alphabet order (from Unicode/ANSI/ASCII?)
-  - [ ] one default layout (maybe math from 8.5/11-ish, so it depends on how many letters to show)
-  - [ ] a means to select words (pictures having already been selected)
+- [ ] Output Alphabet chart with
+  - [ ] *Never more than one chart showing*
+  - [x] one default set of characters to display (all consonant and vowel groups, which show up anywhere)
+  - [x] one default alphabet order (from Unicode/ANSI/ASCII?)
+  - [x] one default layout (maybe math from 8.5/11-ish, so it depends on how many letters to show)
+  - [x] a means to select words (pictures having already been selected)
+  - [ ] output to PDF
 - [ ] Decide how to address sorting and reporting with obligatory morphology, implement and document for users.
 - [ ] French translation
 
@@ -19,13 +21,87 @@
 - [x] user interface
   - [x] Consider removing group numbers from UI. Call it 'this group'?
 - [ ] Segment reports by sort groups (not current form)
-- [ ] figure out sorting by root position (even if full implementation for v1.1)
-- [ ] figure out filtering by noun/verb class (even if full implementation for v1.1)
 - [ ] decide what to do with ad hoc groups, either to maintain (and update), or drop altogether
 - [ ] fix add words crashing on no words
-- [ ] fix no error on new language when directory already exists
+- [x] fix no error on new language when directory already exists
+## A-Z+T 1.1+ Bugs (for later)
+- [ ] figure out sorting by root position (even if full implementation for v1.1)
+- [ ] figure out filtering by noun/verb class (even if full implementation for v1.1)
 
 # Version 1.1+
+
+## Generalize sorting
+- include syllables, words, and ps-profile groups
+
+## Implement Syllable Sorting
+- make syllable profile a data point, rather than automated analytical abstraction.
+- presort by automated abstraction, ask user to sort, verify, and join per usual.
+
+## Implement Word Sorting
+- find any words in sort group which have the same initial form,
+- presort them as the same, then ask the user to verify, as usual
+- maybe keep them as a sort group button, so they can be iterated through as needed?
+- the goal is to treat duplicates together, whether from lexicon or text.
+
+## Combine Profiles for Checks Where Possible
+- Implement tests for #C, #V, C# and V#
+  - also test for V1 across CVC, CCVC, CVCV, etc?
+  - #cV could be First vowel after a (single) word initial consonant (CVC, CVCV, etc)?
+  - #vC could be first Consonant after a (single) word initial vowel
+- implement methods to convert between check names for profile (CVC-C1=#C, VCV-V1=#V).
+  - Something like
+    - Sn:S# where n==profile.count(S) and profile.endswith(S) (CVCV-C2 ≠ C#)
+    - Sn:#S where n==1 and profile.startswith(S) (CVCV-V1 ≠ #V)
+  - These must include null responses, e.g., #C doesn't exist for VCV, CVC-V1 isn't any of these checks.
+- Mark results of these two tests together
+- update forms for examples across all ps-profiles together, at least for transcription/glyph change
+
+## Split transcription page for Segments
+- [ ] *move form updating function to verification, or perhaps to the end of maybesort, or perhaps in segment correlation.*
+- [ ] trigger a simplified form when macrogroup sort ends with an integer group
+  - this happens automatically on maybesort end for first check of this cvt (for any ps-profile).
+  - just ask for a name with an OK button; remove excess complexity.
+  - iterate through this page, once for each integer group
+- make transcription page agnostic of ps and profile; only sensitive to macrogroups.
+- Allow user to rename a category, but don't force it. The process should run smoothly without the transcription page, except for integer macrogroups.
+- Allow this page to be called ad hoc by users.
+
+## Correlate Segment Transcriptions into Macrogroups
+- [ ] Store macrogroups in a new variable, probably lists keyed by C and V in a dictionary, just to keep vowel and consonant groups distinct.
+- [ ] at the end of maybesort, ask user to sort each group into macrogroups: V1=a should be connected with V2=a, V1=V2=a, etc. This should work _the same as sorting words into groups_:
+  - This should not be optional. Make a decision and record it, even if you'll change it later.
+  - *Presort* all the groups called <b> into one group, then ask user to verify.
+  - will need buttons that are both grouped and sorting. That is, we can cycle through a list of words, AND click to remove. Or AND click put it in this group?
+    - this may require a group button which consists of group buttons...
+  - Anything *removed* gets sorted back into another group, or a
+    - new groups can be created by 'different/other' here
+      - These new groups will need to be resolved as for words, at the end of maybesort. (even with join?)
+  - If a group for a ps-profile is sorted *into* the same macrogoup as another group from that same ps-profile, we must immediately resolve this conflict:
+    - CVC-C1=bh should not be able to join <b> if it already has a CVC-C1 group.
+      - Doing this would conflate the two groups, which have already been asserted to be different.
+        - If they aren't different, they should be joined (go back and do this)
+          - offer to go back to join
+            - Perhaps put a button here at all times, that would take the user back to the join page for this ps-profile
+            - perhaps offer this if the user tries to put an unsorted group back into the group it just came from?
+              - The offer will need to be clear what is suggested, with examples and maybe some rationale
+              - the join page could be presented with the two groups to join highlighted.
+              - This would require tracking something of a history of sorting, especially if there was even one sort between the two.
+            - What to do if the user refuses to join? just keep going back and forth?
+        - If the are different, then one doesn't belong:
+          - complain and don't let the user do it? I think this is bad, generally
+          - kick the other item out (name it Int)? <== do this first
+            - track where each Int group last came from. This will help limit endlessly circular workflows, if two groups really should just be joined, for instance.
+              - this might be done by just leaving the form alone for Int groups.
+  - once all groups are verified, write form corrections.
+- Sorting needs to be error-recoverable; if users say CVC-C1=b is with CVCV-C1=b, but mixed either up with <bh>, that should be something we can un/redo ('immediately resolve', below).
+- macrogroups form the input for various processes:
+  - Alphabet chart
+  - other reports?
+
+
+## Combine profile-check groups into  for graphs
+
+## Implement Text sorting
 
 ## Tone Frame exemplification
 - [ ] put real lexical examples, in place of < x lang word>
