@@ -3,7 +3,7 @@
 # A-Z+T 1.0 release stoppers
 *This is the A−Z+T feature set required for largely independent use from start to Alphabet chart, to tone data collection*
 - [ ] Output Alphabet chart with
-  - [ ] *Never more than one chart showing*
+  - [x] *Never more than one chart showing*
   - [x] one default set of characters to display (all consonant and vowel groups, which show up anywhere)
   - [x] one default alphabet order (from Unicode/ANSI/ASCII?)
   - [x] one default layout (maybe math from 8.5/11-ish, so it depends on how many letters to show)
