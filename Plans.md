@@ -77,7 +77,7 @@
     - new groups can be created by 'different/other' here
       - These new groups will need to be resolved as for words, at the end of maybesort. (even with join?)
   - If a group for a ps-profile is sorted *into* the same macrogoup as another group from that same ps-profile, we must immediately resolve this conflict:
-    - CVC-C1=bh should not be able to join <b> if it already has a CVC-C1 group.
+    - CVC-C1=bh should not be able to join ```<b>``` if it already has a CVC-C1 group.
       - Doing this would conflate the two groups, which have already been asserted to be different.
         - If they aren't different, they should be joined (go back and do this)
           - offer to go back to join
