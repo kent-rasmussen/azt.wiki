@@ -57,7 +57,9 @@
 - update forms for examples across all ps-profiles together, at least for transcription/glyph change
 
 ## Split transcription page for Segments
-- [ ] *move form updating function to verification, or perhaps to the end of maybesort, or perhaps in segment correlation.*
+- [x] move form updating function to verification, or perhaps to the end of maybesort, or perhaps in segment correlation.
+- [ ] make stripped down window for transcribing segment groups
+- [ ] make stripped window work smoothly, in terms of UI
 - [ ] trigger a simplified form when macrogroup sort ends with an integer group
   - this happens automatically on maybesort end for first check of this cvt (for any ps-profile).
   - just ask for a name with an OK button; remove excess complexity.
