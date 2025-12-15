@@ -2,18 +2,17 @@
 
 # A-Z+T 1.0 release stoppers
 *This is the A−Z+T feature set required for largely independent use from start to Alphabet chart, to tone data collection*
-- [ ] Output Alphabet chart with
+- [x] Output Alphabet chart with
   - [x] *Never more than one chart showing*
   - [x] one default set of characters to display (all consonant and vowel groups, which show up anywhere)
   - [x] one default alphabet order (from Unicode/ANSI/ASCII?)
   - [x] one default layout (maybe math from 8.5/11-ish, so it depends on how many letters to show)
   - [x] a means to select words (pictures having already been selected)
-  - [ ] output to PDF
+  - [x] output to PDF
 - [ ] Decide how to address sorting and reporting with obligatory morphology, implement and document for users.
 - [ ] French translation
 
 ## A-Z+T 1.0 Bugs
-- [ ] Figure out why CS isn't working (not in settings?)
 - [x] Segment interpretation settings saving and operating as expected!!
 - [x] under the hood
   - [x] self.verifybutton
