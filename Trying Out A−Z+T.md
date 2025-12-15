@@ -13,12 +13,12 @@ There is also a script installer for Ubuntu Linux; please let me know if you hav
 When you open [A-Z+T] for the first time, it will do some stuff in the background to make sure you have all needed modules installed, and scale some images for your screen. Then you'll see a window like this:
 ![New_1](images/New_1.png)
 
-For first testing, I recommend starting with a demo database, as this will provide you with data to sort on immediately. Afterwards, you can come back here and start with a new database, to try out that process.
+For first testing, I recommend starting with a demo database, as this will provide you with data to sort on immediately. Afterwards, you can come back here and start with a new database, to try out that process, too.
 
 The next page will ask for a language:
 ![New_Demo](images/New_Demo.png)
 
-To test this well, you should select the language you know best. If you speak English, it provides very interesting sorting data, because of how inconsistent the orthography is; other languages may be less interesting. This can take some time to set up, but should land you on a page like this:
+To test [A-Z+T] as it is intended to be used, you should select the language you know best. If you speak English, it provides very interesting sorting data, because of how inconsistent the orthography is; other languages may be less interesting. This can take some time to set up, but should land you on a page like this:
 ![SortT](images/SortT.png)
 
 Before sorting anything, you will not have a status table, as you have not sorted anything. [A-Z+T] also starts you with vowels in nouns, by default (not Tone, as pictured).
@@ -33,7 +33,7 @@ I find that sorting the 9 VC Nounds, the 10 CV Nouns, then the 11 VCVC Nouns, pr
 
 ## Work in Progress
 
-Please, please, let me know whatever problems you run into, whether you find a bug, or just something you didn't expect. The standard of development I strive for is minimal orientation and no training. I want people to largely be able to just do this, so anything that is unclear or unexpected is something I want to address.
+Please, please, let me know whatever problems you run into, whether you find a bug, or just something you didn't expect. The standard of development I strive for is _minimal orientation_ and _no training_. I want people to largely be able to just do this, so anything that is unclear or unexpected is something I want to address.
 
 
 

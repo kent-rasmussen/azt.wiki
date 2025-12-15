@@ -17,6 +17,9 @@ See first [What A-Z+T Does and Doesn't Do](What-AZT-does)
 * [Here](Screenshots) are some screenshots of [A-Z+T].
 * More screenshots, of [Transcription task with comparison of tone groups](Transcription-page-with-comparison-of-tone-groups)
 
+# Testing
+* [Here](Trying-Out-A−Z-T) are some notes on trying out [A-Z+T].
+
 # Organizing your program
 * See [this](Grammatical-Category-Order) for info on which words to study first.
 
