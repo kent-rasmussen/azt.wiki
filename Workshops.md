@@ -27,13 +27,19 @@ If you want any of these workshops in your home area, please consider inviting a
 
 ### Goals
 - Install A→Z+T, and familiarize the team with the overall project, the A→Z+T interface.
-- Familiarize the team with the Add Words and Record Words tasks.
 - Decide on citation forms for nouns and verbs.
-- Get the team started on the Add Words task.
-  - Better: Add and Parse Words (This will be available with version 1.0)
-  - Fix any image problems (Available in A-Z+T 1.1)
-- Get the team started on the Record Words task.
-  - this may need to break into two workshops
+- Familiarize the team with the *Add and Parse Words with Audio* task.
+  - if your language does not have morphologically related second forms which can confirm part of speech, you may do the task without parsing (but have some way to confirm you are giving the correct part of speech for each word).
+  - if your team has trouble recording audio, you may do the task without audio in the initial collection. This will involve more typing (all characters) and you will need to record after the fact (with the *Record Words* task).
+- decide on a pace, and prepare to track your progress:
+  - 1 word/minute is reasonable, though some will work faster or slower.
+  - if you do 60 words/hour over 8 hours, you will have 480 words per day.
+  - if you do 500 words per day, you will have the 1700 word Comparative African wordlist in a bit more than three (3) days.
+  - rule of thumb: the more conversation you have on each word, the longer the whole work will take. The only necessary conversation is:
+    - what single, real, word in our language communicates this idea? (no phrases)
+    - have we used that word before? (If so, please choose another; duplicates will slow you down.)
+    - If the meaning isn't exactly correct, or not as precise as it could be, that is probably fine. So long as it is a real word, and someone who knows the language can identify the word based on the form and gloss information provided.
+    - take some time to select a more appropriate image, if available, but again, don't taketoo long.
 
 ### Follow-up Action Items
 - Finish collecting the Comparative African wordlist
