@@ -2,9 +2,10 @@ See first [What A-Z+T Does and Doesn't Do](What-AZT-does)
 
 # Philosophical
 * [Here](https://github.com/kent-rasmussen/azt/wiki/Design-Criteria) are my design criteria for [A-Z+T].
-* A published   eleven (11) page book chapter justifying Phonology First, the philosophy underpinning the work [A-Z+T] is designed to support, is hosted [here](https://hdl.handle.net/10125/74745) ([direct link](https://scholarspace.manoa.hawaii.edu/bitstreams/ef2065ca-13ea-4e0e-b73b-68e0fc64e99e/download)):
+* A published eleven (11) page book chapter justifying Phonology First, the philosophy underpinning the work [A-Z+T] is designed to support, is hosted [here](https://hdl.handle.net/10125/74745) ([direct link](https://scholarspace.manoa.hawaii.edu/bitstreams/ef2065ca-13ea-4e0e-b73b-68e0fc64e99e/download)):
   - starting with data collected in the language of wider communication (LWC).
   - collecting categorical judgments before assigning value to any item or group.
+  - NotebookLM created videos in [English](videos/Phonology_First.mp4) and [French](videos/La_phonologie_d_abord.mp4) that summarizes this chapter. There are also 20 min podcasts in [English](podcasts/Categorizing_Sounds_Before_Describing_Them.m4a) and [French](podcasts/L_intuition_du_locuteur_avant_la_phonétique.m4a).
 * [This page](tone-group-correlation) explains how [A-Z+T] analyzes surface groups to draft tone underlying form groups.
 
 # Practical
