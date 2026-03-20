@@ -1,7 +1,8 @@
 See first [What A-Z+T Does and Doesn't Do](What-AZT-does)
 
 # Easy Start
-Install ['A−Z+T Recorder'](A%E2%88%92Z-T-Recorder) and record your wordlist.
+* Install ['A−Z+T Recorder'](A%E2%88%92Z-T-Recorder) and record your wordlist.
+* After recording your wordlist, see ['After A−Z+T Recorder'](After-A%E2%88%92Z-T-Recorder) for next steps.
 
 # Philosophical
 * [Here](https://github.com/kent-rasmussen/azt/wiki/Design-Criteria) are my design criteria for [A-Z+T].
