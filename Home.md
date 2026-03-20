@@ -1,5 +1,8 @@
 See first [What A-Z+T Does and Doesn't Do](What-AZT-does)
 
+# Easy Start
+Install ['A−Z+T Recorder'](A%E2%88%92Z-T-Recorder) and record your wordlist.
+
 # Philosophical
 * [Here](https://github.com/kent-rasmussen/azt/wiki/Design-Criteria) are my design criteria for [A-Z+T].
 * A published eleven (11) page book chapter justifying Phonology First, the philosophy underpinning the work [A-Z+T] is designed to support, is hosted [here](https://hdl.handle.net/10125/74745) ([direct link](https://scholarspace.manoa.hawaii.edu/bitstreams/ef2065ca-13ea-4e0e-b73b-68e0fc64e99e/download)):
