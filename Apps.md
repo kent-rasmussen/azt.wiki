@@ -4,6 +4,10 @@
 
 [This tool](apps/aztcollab-0.25.0-arm64-v8a_armeabi-v7a-release.apk?) keeps track of your data, and helps share it with others 
 
+To use this app to share [A-Z+T] data with others, you need:
+1. A GitHub account (https://github.com/)
+2. to install https://github.com/apps/azt-collaboration into your GitHub account.
+
 ## [A-Z+T] Recorder
 
 [This tool](apps/azt_recorder-1.37.11-arm64-v8a_armeabi-v7a-release.apk) helps you record words in your language, and allows you to change pictures if you like. ([latest version](apps/azt_recorder-latest)
