@@ -27,4 +27,4 @@ Whether you are starting now, or continuing work, you will want to share it.
 
   No PATs, no tokens, no git usernames. Just a one-time code entry.
 
-
+[A-Z+T]:  https://github.com/kent-rasmussen/azt
