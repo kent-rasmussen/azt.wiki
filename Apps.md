@@ -2,7 +2,7 @@
 
 ## [A-Z+T] Collaboration
 
-[This tool](aztcollab-0.25.0-arm64-v8a_armeabi-v7a-release.apk) keeps track of your data, and helps share it with others
+[This tool](aztcollab-0.25.0-arm64-v8a_armeabi-v7a-release.apk?raw=True) keeps track of your data, and helps share it with others
 
 ## [A-Z+T] Recorder
 
