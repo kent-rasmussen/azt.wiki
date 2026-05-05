@@ -2,11 +2,11 @@
 
 ## [A-Z+T] Collaboration
 
-[This tool](apps/aztcollab-0.25.0-arm64-v8a_armeabi-v7a-release.apk?) keeps track of your data, and helps share it with others
+[This tool](apps/aztcollab-0.25.0-arm64-v8a_armeabi-v7a-release.apk?) keeps track of your data, and helps share it with others 
 
 ## [A-Z+T] Recorder
 
-[This tool](apps/azt_recorder-1.37.11-arm64-v8a_armeabi-v7a-release.apk) helps you record words in your language, and allows you to change pictures if you like.
+[This tool](apps/azt_recorder-1.37.11-arm64-v8a_armeabi-v7a-release.apk) helps you record words in your language, and allows you to change pictures if you like. ([latest version](apps/azt_recorder-latest)
 
 ## [A-Z+T] Viewer
 
