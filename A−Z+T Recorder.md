@@ -13,12 +13,15 @@ You will need a couple things to get started
 ## Collaboration information
 
 Whether you are starting now, or continuing work, you will want to share it.
+- enter how you want your name to appear
 - select Github (or Gitlab)
 - create an account there, if you don't have one already
-- input your 
+- click "Connect to GitHub" and follow instructions
+  - go to github.com site
+  - paste code 
 
 1. Tap "Connect to GitHub"
-2. App shows: "Go to github.com/login/device and enter code WDJB-MJHT"
+2. App shows: "Go to github.com/login/device and enter code WDJB-MJHT" (but with your code)
 3. User opens a browser, enters the code, clicks "Authorize"
 4. App automatically detects authorization and is ready to go
 
