@@ -2,7 +2,7 @@
 
 ## [A-Z+T] Collaboration
 
-[This tool](https://github.com/kent-rasmussen/azt-collaboration/releases/latest) keeps track of your data, and helps share it with others 
+[This tool](https://github.com/kent-rasmussen/azt-collab/releases/latest) keeps track of your data, and helps share it with others 
 
 To use this app to share [A-Z+T] data with others, you need:
 1. A GitHub account (https://github.com/)
