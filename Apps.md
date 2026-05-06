@@ -10,7 +10,7 @@ To use this app to share [A-Z+T] data with others, you need:
 
 ## [A-Z+T] Recorder
 
-[This tool](https://github.com/kent-rasmussen/azt-recorder/releases/latest) helps you record words in your language, and allows you to change pictures if you like.
+[This tool](https://github.com/kent-rasmussen/azt-recorder/releases/latest/download/asset-name.zip) helps you record words in your language, and allows you to change pictures if you like.
 
 ## [A-Z+T] Viewer
 
