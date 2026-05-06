@@ -14,6 +14,6 @@ To use this app to share [A-Z+T] data with others, you need:
 
 ## [A-Z+T] Viewer
 
-[This tool](apps/azt_viewer-0.7.1-arm64-v8a_armeabi-v7a-release.apk) just let's you look at your data; it is mostly for testing.
+[This tool](https://github.com/kent-rasmussen/azt-viewer/releases/latest/download/azt_viewer.apk) just let's you look at your data; it is mostly for testing.
 
 [A-Z+T]:  https://github.com/kent-rasmussen/azt
