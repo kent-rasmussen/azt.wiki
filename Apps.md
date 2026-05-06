@@ -2,7 +2,7 @@
 
 ## [A-Z+T] Collaboration
 
-[This tool](https://github.com/kent-rasmussen/azt-collab/releases/latest/download/) keeps track of your data, and helps share it with others 
+[This tool](https://github.com/kent-rasmussen/azt-collab/releases/latest/download/aztcollab.apk) keeps track of your data, and helps share it with others 
 
 To use this app to share [A-Z+T] data with others, you need:
 1. A GitHub account (https://github.com/)
@@ -10,7 +10,7 @@ To use this app to share [A-Z+T] data with others, you need:
 
 ## [A-Z+T] Recorder
 
-[This tool](https://github.com/kent-rasmussen/azt-recorder/releases/latest/download/azt_recorder*.apk) helps you record words in your language, and allows you to change pictures if you like.
+[This tool](https://github.com/kent-rasmussen/azt-recorder/releases/latest/download/azt_recorder.apk) helps you record words in your language, and allows you to change pictures if you like.
 
 ## [A-Z+T] Viewer
 
