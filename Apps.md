@@ -10,10 +10,10 @@ To use this app to share [A-Z+T] data with others, you need:
 
 ## [A-Z+T] Recorder
 
-[This tool](https://github.com/kent-rasmussen/azt-recorder/releases/latest/download/azt_recorder.apk) helps you record words in your language, and allows you to change pictures if you like.
+[This tool](https://github.com/kent-rasmussen/azt-recorder/releases/latest/download/aztrecorder.apk) helps you record words in your language, and allows you to change pictures if you like.
 
 ## [A-Z+T] Viewer
 
-[This tool](https://github.com/kent-rasmussen/azt-viewer/releases/latest/download/azt_viewer.apk) just let's you look at your data; it is mostly for testing.
+[This tool](https://github.com/kent-rasmussen/azt-viewer/releases/latest/download/aztviewer.apk) just let's you look at your data; it is mostly for testing.
 
 [A-Z+T]:  https://github.com/kent-rasmussen/azt
