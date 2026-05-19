@@ -2,7 +2,9 @@
 
 ## [A-Z+T] Collaboration
 
-[This tool](https://github.com/kent-rasmussen/azt-collab/releases/latest/download/aztcollab.apk) keeps track of your data, and helps share it with others 
+[This tool](https://github.com/kent-rasmussen/azt-collab/releases/latest/download/aztcollab.apk) keeps track of your data, and helps share it with others.
+ 
+Have a look at [Recommended Device Specifications](https://github.com/kent-rasmussen/azt-collab/blob/main/docs/minimum_device_spec.md)
 
 To use this app to share [A-Z+T] data with others, you need:
 1. A GitHub account (https://github.com/)
