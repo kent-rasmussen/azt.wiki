@@ -16,7 +16,7 @@ See first [What A-Z+T Does and Doesn't Do](What-AZT-does)
 * A published 16 page book chapter describing [A-Z+T] is hosted [here](https://hdl.handle.net/10125/74754) ([direct link](https://scholarspace.manoa.hawaii.edu/bitstreams/01dfadab-c568-4a3b-9da3-0e85c495535e/download))
 * see a [process overview](Process-Overview) for [A-Z+T].
 * See [Updating](Updating) to use the most recent version of [A-Z+T]
-* Information on [Sharing via GitHub](Sharing data via GitHub)
+* Information on [Sharing via GitHub](Sharing-via-GitHub)
 * [Here](UI) are some notes on the user interface.
 * Information on [Tone Frames](ToneFrames) in [A-Z+T].
 * [Here](Video-Drafts) are some brief video tutorials.
