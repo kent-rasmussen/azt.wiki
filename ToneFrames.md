@@ -36,23 +36,22 @@ If you absolutely regret a tone frame you have set up, all your frames are store
 - Work with one speaker, as this can be a lot of work, and doesn't typically require group discussion.
 - You want at least four frames, such that
   - Each frame gives a different tonal melody than the other frames (choose 1, 2, or 3):
-    - 1. just one tone before or after each word:
-      - High tone immediately before the word (H__)
-      - High tone immediately after the word (__H)
-      - Low tone immediately before the word (L__)
-      - Low tone immediately after the word (__L)
-    - 2. just one tone on each side of each word:
-      - (L__L): Low tone immediately before the word, Low tone immediately after the word
-      - (H__L): High tone immediately before the word, Low tone immediately after the word
-      - (H__H): High tone immediately before the word, High tone immediately after the word
-      - (L__H): Low tone immediately before the word, High tone immediately after the word
-    - 3. Same as two, but some extra content outside the tones immediately before/after the word.
-    - Syntax can have unexpected impacts on tone, so it is best to keep the morphosyntactic complexity of these frames
-      - the same across all frames
-      - as minimal as possible
-    - Be careful of frames that look different, but give the same results:
-      - In a noun-noun construction, a preceding/following H noun v L noun would NOT give tonally distinct frames if there is any tone separating them (e.g. genitive marker), whether that tone is H or L, as it would be the same tone for H or L nouns. If that genitive marker varies, e.g., agrees with a head noun class, then the situation is more complex, making it more important to control for noun classes and their effects in your frames
-  - Each frame can be used with almost all words in the class for which they were designed (i.e., noun or verb).
+  - Each frame can be used with almost all words in the class for which they were designed (i.e., noun or verb) --without changing. A frame that changes for each word will not be a controlled context for study.
+  - Each frame is as simple as possible, in terms of sounds and words. The more content, the more likely it will cause problems. The simpler, the easier syntactic consistency will be to achieve.
+  - Ideally, just one tone before or after each word:
+    - High tone immediately before the word (H__)
+    - High tone immediately after the word (__H)
+    - Low tone immediately before the word (L__)
+    - Low tone immediately after the word (__L)
+  - Or, just one tone on each side of each word:
+    - (L__L): Low tone immediately before the word, Low tone immediately after the word
+    - (H__L): High tone immediately before the word, Low tone immediately after the word
+    - (H__H): High tone immediately before the word, High tone immediately after the word
+    - (L__H): Low tone immediately before the word, High tone immediately after the word
+  - Or, include some extra content outside the tones immediately before/after the word. Add only what is required by 
+    the syntax of the language to make simple but fluent utterances.
+  - **N.B.** Be careful of frames that look different, but give the same results:
+    - In a noun-noun construction, a preceding/following H noun v L noun would NOT give tonally distinct frames if there is any tone separating them (e.g. genitive marker), whether that tone is H or L, as it would be the same tone for H or L nouns. If that genitive marker varies, e.g., agrees with a head noun class, then the situation is more complex, making it more important to control for noun classes and their effects in your frames
 - This may take several hours, or longer.
 - If you don't already understand what this entails, you will need help from a linguist near you.
 - If you think you _do_ already understand what this entails, please watch [these videos](Designing-Tone-Frames), just so we're on the same page.
